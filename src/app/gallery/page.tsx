@@ -58,7 +58,7 @@ export default function GalleryPage() {
                         width={image.width}
                         height={image.height}
                         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                        className="aspect-[4/3] w-full object-cover"
+                        className={`aspect-[4/3] w-full bg-[#edf0e8] ${image.showFull ? "object-contain" : "object-cover"}`}
                       />
                     </div>
                   </li>

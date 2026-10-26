@@ -7,6 +7,7 @@ export type GalleryImage = {
   category: GalleryCategory;
   width: number;
   height: number;
+  showFull?: boolean;
 };
 
 const base = "/images/clinic";
@@ -51,6 +52,7 @@ export const galleryImages: GalleryImage[] = [
     category: "Treatment Rooms",
     width: 960,
     height: 1280,
+    showFull: true,
   },
   {
     src: `${base}/treatment-room-table-and-consultation-room-door.jpeg`,
