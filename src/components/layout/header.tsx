@@ -11,6 +11,7 @@ const navItems = [
   { href: "/blog", label: "Blog" },
   { href: "/store", label: "Store" },
   { href: "/doctor", label: "Doctor" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" },
 ];
 

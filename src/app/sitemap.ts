@@ -16,6 +16,7 @@ const indexablePaths = [
   "/blog/",
   "/contact/",
   "/doctor/",
+  "/gallery/",
   "/store/",
   "/treatments/",
 ];
