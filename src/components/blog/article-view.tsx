@@ -5,6 +5,7 @@ import { VisitingKeralaInfo } from "@/components/content/visiting-kerala-info";
 import { RelatedTreatments } from "@/components/content/related-content";
 import { Container } from "@/components/ui/container";
 import type { BlogBlock, BlogPost } from "@/content/blog";
+import { malayalamPostSlugs } from "@/content/blog-ml";
 import { visitorAirportInfo } from "@/content/visitor-info";
 import { siteConfig } from "@/config/site";
 import { getWhatsAppUrl, withBasePath } from "@/lib/site";
@@ -312,7 +313,9 @@ export function ArticleView({
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a05435]">
                 {t.eyebrow}
               </p>
-              <LanguageToggle slug={post.slug} locale={locale} />
+              {malayalamPostSlugs.includes(post.slug) ? (
+                <LanguageToggle slug={post.slug} locale={locale} />
+              ) : null}
             </div>
             <h1
               className={`mt-3 font-serif text-4xl text-[#1d3026] sm:text-5xl ${

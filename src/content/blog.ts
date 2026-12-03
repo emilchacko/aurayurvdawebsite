@@ -69,6 +69,146 @@ export type BlogPost = {
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "udvarthanam-weight-management-thiruvalla",
+    title: "Udvarthanam: An Ayurvedic Approach to Weight Management",
+    metaTitle: "Udvarthanam for Weight Management in Thiruvalla | Aura Ayurveda",
+    description:
+      "Explore Udvarthanam, a traditional Ayurvedic herbal powder massage, and learn how it can be discussed as part of a personalised weight-management plan in Thiruvalla.",
+    publishedDate: "2026-12-03",
+    updatedDate: "2026-12-03",
+    author: {
+      type: "Organization",
+      name: siteConfig.businessName,
+      url: siteConfig.siteUrl,
+    },
+    heroImage: {
+      src: "/images/blog/weight-management-waist-measurement.jpg",
+      alt: "A person having their waist measured; illustrative photo",
+      width: 1200,
+      height: 800,
+    },
+    body: {
+      hook:
+        "If you are working towards a healthier weight, Ayurveda offers a way to look beyond a number on the scale. Udvarthanam, a traditional herbal powder massage, can be discussed alongside food, movement and daily routines as part of an individual approach to wellbeing.",
+      internationalTerms: "Udvarthanam is also spelled Udwarthanam or Udvartana.",
+      introduction:
+        "At Aura Ayurveda in Manjadi, Thiruvalla, you can discuss your goals with Dr. Lidiya Thomas, BAMS, and explore whether Udvarthanam is appropriate for you. Here is an introduction to the therapy and the Ayurvedic thinking behind it.",
+      sections: [
+        {
+          heading: "What is Udvarthanam?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Udvarthanam is an Ayurvedic body therapy in which herbal powders are applied to the skin with massage strokes. Preparations and techniques vary; the choice of powder and pressure should take your health, skin and comfort into account.",
+            },
+            {
+              type: "paragraph",
+              text: "Traditionally, Udvarthanam is considered in Ayurvedic care for people who wish to manage their weight. Rather than following the same routine for everyone, the practitioner considers the individual before suggesting a therapy.",
+            },
+          ],
+        },
+        {
+          heading: "How Ayurveda approaches weight management",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurveda considers factors such as digestion, daily habits and a person's constitution when discussing weight and wellbeing. Within this traditional framework, Udvarthanam may be considered alongside a suitable diet and lifestyle rather than as an isolated treatment.",
+            },
+            {
+              type: "paragraph",
+              text: "Your health history, medicines, sleep, activity and goals also matter. The doctor can help you build a plan that respects your circumstances and complements any medical care you already receive.",
+            },
+          ],
+        },
+        {
+          heading: "What might a consultation involve?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Your consultation is a chance to share your goals, health history, medicines, skin concerns and daily routine. The doctor can discuss whether Udvarthanam is suitable, explain the proposed care and answer your questions.",
+            },
+            {
+              type: "paragraph",
+              text: "Ask about the powder used, the session, duration, cost and any preparation or after-care. A plan is individual, and you can discuss the suggested approach before deciding whether to proceed.",
+            },
+          ],
+        },
+        {
+          heading: "Is Udvarthanam right for you?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Tell the doctor about allergies, sensitive skin, rashes, eczema, wounds, skin infections, varicose veins or pain, and mention pregnancy, recent childbirth, surgery or any medical condition. Powders and massage can irritate skin, so suitability and pressure need individual attention.",
+            },
+            {
+              type: "paragraph",
+              text: "Avoid massage over broken or inflamed skin. Tell the practitioner and stop if a session causes pain or irritation. Seek medical advice for a severe reaction or concerning symptoms, and continue any prescribed treatment unless your doctor advises otherwise.",
+            },
+          ],
+        },
+        {
+          heading: "A sustainable approach to weight management",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "A balanced eating pattern, movement you enjoy and adequate sleep can support a sustainable routine. Udvarthanam can be considered as one part of that wider approach, not as a substitute for it.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "For more practical ideas, read our guide to ",
+              linkText: "safe weight loss and Ayurvedic diet",
+              href: "/blog/safe-weight-loss-ayurvedic-diet-kerala/",
+              after: ".",
+            },
+          ],
+        },
+        {
+          heading: "Ask Aura Ayurveda in Thiruvalla",
+          afterArticle: true,
+          blocks: [
+            {
+              type: "contactCta",
+              text: "Would you like to explore an Ayurvedic approach to weight management? Contact Aura Ayurveda in Manjadi, Thiruvalla, to discuss Udvarthanam and a consultation with Dr. Lidiya Thomas, BAMS.",
+              whatsappMessage: `Hello, I would like to enquire about Udvarthanam and weight management at ${siteConfig.businessName} in Manjadi, Thiruvalla.`,
+              whatsappLabel: "Ask about Udvarthanam on WhatsApp",
+            },
+          ],
+        },
+      ],
+    },
+    faq: [
+      {
+        question: "How is Udvarthanam used in Ayurvedic weight management?",
+        answer:
+          "It is traditionally considered alongside individual dietary and lifestyle guidance. The doctor can discuss whether it is appropriate for you; results vary and weight loss is not guaranteed.",
+      },
+      {
+        question: "Is Udvarthanam suitable for everyone?",
+        answer:
+          "No. Discuss your health, skin, allergies and medicines with a doctor first, particularly if you are pregnant, have recently given birth or have skin irritation or varicose veins.",
+      },
+      {
+        question: "How many Udvarthanam sessions will I need?",
+        answer:
+          "There is no fixed number that guarantees a result. Ask a qualified practitioner whether it is appropriate for you and discuss the proposed plan, costs and alternatives before booking.",
+      },
+      {
+        question: "Can I enquire about Udvarthanam in Thiruvalla?",
+        answer: `Contact ${siteConfig.businessName} in Manjadi, Thiruvalla, to ask about Udvarthanam and arrange a consultation.`,
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/blog/safe-weight-loss-ayurvedic-diet-kerala/",
+        label: "Safe weight loss with an Ayurvedic diet",
+      },
+      { href: "/ayurveda/", label: "Learn about Ayurvedic consultations" },
+      { href: "/doctor/", label: "Meet Dr. Lidiya Thomas" },
+      { href: "/contact/", label: "Contact Aura Ayurveda" },
+    ],
+    relatedTreatments: ["udvarthanam", "ayurvedic-body-therapies"],
+  },
+  {
     slug: "ayurvedic-skincare-different-skin-types-prakriti",
     title: "Why Ayurvedic Skincare Is Different for Every Skin Type",
     metaTitle: "Ayurvedic Skincare for Every Skin Type | Aura Ayurveda",
@@ -1313,6 +1453,10 @@ export const blogPosts: readonly BlogPost[] = [
       },
     ],
     relatedLinks: [
+      {
+        href: "/blog/udvarthanam-weight-management-thiruvalla/",
+        label: "Udvarthanam for weight management: what to know",
+      },
       {
         href: "/blog/food-as-medicine-ayurveda/",
         label: "Food as Medicine: The Ayurvedic Way of Eating",

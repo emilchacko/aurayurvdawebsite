@@ -14,6 +14,23 @@ export type Treatment = {
 
 export const treatments: Treatment[] = [
   {
+    slug: "udvarthanam",
+    title: "Udvarthanam for Weight Management",
+    shortDescription:
+      "A traditional Ayurvedic herbal powder massage to discuss as part of an individual weight-management plan.",
+    description:
+      "Udvarthanam is a traditional Ayurvedic body therapy using herbal powders and massage strokes. Discuss it with the doctor alongside your weight-management goals, daily routine and health history.",
+    whoItsFor:
+      "People interested in an Ayurvedic approach to weight management can enquire about Udvarthanam. Tell the doctor about sensitive skin, allergies, varicose veins, pregnancy, recent childbirth and other health concerns.",
+    whatToExpect:
+      "The doctor discusses your goals, health history and skin before advising whether the therapy is suitable. Ask the clinic about the powders used, session duration, cost and after-care.",
+    category: "Weight Management",
+    image: "/images/blog/weight-management-waist-measurement.jpg",
+    imageAlt: "A person having their waist measured; illustrative photo",
+    relatedPosts: ["udvarthanam-weight-management-thiruvalla"],
+    updatedDate: "2026-12-03",
+  },
+  {
     slug: "prasavaraksha",
     title: "Prasavaraksha (Ayurvedic Postnatal Care)",
     shortDescription:
