@@ -22,49 +22,73 @@ const focusAreas = [
     title: "Hair & Scalp Care",
     summary: "Support for hair fall, dandruff, and scalp wellness.",
     image: "/images/focus-areas/hair-scalp.jpg",
-    imageAlt: "Hair being styled",
+    href: "/treatments/#ayurvedic-dandruff-treatment",
+    linkLabel: "Explore hair care",
+    message: "Hello, I would like to enquire about Ayurvedic hair and scalp care.",
+    treatmentName: "hair",
   },
   {
     title: "Skin Wellness",
     summary: "Gentle guidance for skin care and everyday skin balance.",
     image: "/images/focus-areas/skin-wellness.jpg",
-    imageAlt: "A woman receiving a facial treatment",
+    href: "/treatments/ayurvedic-acne-treatment/",
+    linkLabel: "Explore acne care",
+    message: "Hello, I would like to enquire about Ayurvedic skin care consultations.",
+    treatmentName: "skin",
   },
   {
     title: "Women’s Wellness",
     summary: "Personalized care for daily wellness and women’s health.",
     image: "/images/focus-areas/womens-wellness.png",
-    imageAlt: "A woman enjoying a peaceful moment outdoors with a warm drink",
+    href: "/contact/",
+    linkLabel: "Consultation details",
+    message: "Hello, I would like to enquire about women's wellness consultations.",
+    treatmentName: "womens_wellness",
   },
   {
     title: "Pregnancy & Postnatal Care",
     summary: "Supportive care during pregnancy and recovery after birth.",
     image: "/images/focus-areas/pregnancy-postnatal.jpg",
-    imageAlt: "A baby enjoying a peaceful moment",
+    href: "/treatments/prasavaraksha/",
+    linkLabel: "Explore postnatal care",
+    message: "Hello, I would like to enquire about pregnancy and postnatal care.",
+    treatmentName: "prasavaraksha",
   },
   {
     title: "Joint & Muscle Care",
     summary: "Ayurvedic support for discomfort and movement-related wellness.",
     image: "/images/focus-areas/joint-muscle.jpg",
-    imageAlt: "A man holding his lower back while outdoors",
+    href: "/treatments/back-pain-joint-pain-care/",
+    linkLabel: "Explore joint care",
+    message: "Hello, I would like to enquire about Ayurvedic joint and muscle care.",
+    treatmentName: "general",
   },
   {
     title: "Ayurvedic Therapies",
     summary: "Ayurvedic therapies selected by the doctor for your care plan.",
     image: "/images/focus-areas/ayurvedic-therapies.jpg",
-    imageAlt: "A relaxing massage therapy",
+    href: "/treatments/ayurvedic-body-therapies/",
+    linkLabel: "Explore therapies",
+    message: "Hello, I would like to enquire about Ayurvedic therapies.",
+    treatmentName: "general",
   },
   {
     title: "Weight Management",
     summary: "Lifestyle and dietary guidance for sustainable wellness.",
     image: "/images/focus-areas/weight-management.jpg",
-    imageAlt: "A person meditating as part of a wellness routine",
+    href: "/treatments/udvarthanam/",
+    linkLabel: "Explore Udvarthanam",
+    message: "Hello, I would like to enquire about Ayurvedic weight management.",
+    treatmentName: "general",
   },
   {
     title: "Ayurvedic Medicines",
     summary: "Ayurvedic medicines recommended by the doctor as part of your care plan.",
     image: "/images/focus-areas/ayurvedic-medicines.jpg",
-    imageAlt: "An amber glass bottle with a dropper",
+    href: "/ayurveda/",
+    linkLabel: "About consultations",
+    message: "Hello, I would like to enquire about Ayurvedic medicines and consultations.",
+    treatmentName: "general",
   },
 ];
 
@@ -175,20 +199,44 @@ export default function Home() {
             description={`Explore the services available at ${siteConfig.businessName}.`}
           />
 
-          <div className="mt-7 grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
             {focusAreas.map((area) => (
-              <article key={area.title} className="min-w-0 overflow-hidden rounded-lg border border-[#d8ded4] bg-white">
-                <Image
-                  src={withBasePath(area.image)}
-                  alt={area.imageAlt}
-                  width={640}
-                  height={420}
-                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                  className="aspect-[1.55/1] w-full object-cover"
-                />
-                <div className="p-3 sm:p-4">
-                  <h3 className="font-serif text-lg leading-tight text-[#1d3026] sm:text-xl">{area.title}</h3>
-                  <p className="mt-2 hidden text-sm leading-6 text-[#58665c] sm:block">{area.summary}</p>
+              <article key={area.title} className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-[#e2e5db] bg-[#fffefa]">
+                <Link href={area.href} className="group flex flex-1 flex-col focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#214d3a]">
+                  <Image
+                    src={withBasePath(area.image)}
+                    alt=""
+                    width={640}
+                    height={420}
+                    sizes="(max-width: 1279px) 50vw, 25vw"
+                    className="aspect-[1.55/1] w-full object-cover"
+                  />
+                  <div className="flex flex-1 flex-col px-4 pb-3 pt-4 sm:px-5 sm:pb-4 sm:pt-5">
+                    <h3 className="font-serif text-lg leading-tight text-[#1d3026] sm:text-xl">{area.title}</h3>
+                    <p className="mt-2 hidden text-sm leading-6 text-[#58665c] sm:block">{area.summary}</p>
+                    <span className="mt-4 self-start sm:mt-auto sm:pt-4">
+                      <span className="inline-flex min-h-11 max-w-full items-center rounded-full border border-[#cbd8ca] px-3 py-2 text-sm font-medium leading-5 text-[#214d3a] transition-colors group-hover:border-[#214d3a] group-hover:bg-[#edf2eb]">
+                        {area.linkLabel}
+                      </span>
+                    </span>
+                  </div>
+                </Link>
+                <div className="mx-4 border-t border-[#e5e9e1] sm:mx-5">
+                  <a
+                    href={getWhatsAppUrl(area.message)}
+                    data-track-position="focus_area"
+                    data-treatment-name={area.treatmentName}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Ask about ${area.title} on WhatsApp`}
+                    className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-[#214d3a] transition-colors hover:text-[#a05435] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#214d3a]"
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="size-4 shrink-0">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M20 11.5a8 8 0 0 1-8 8 8.5 8.5 0 0 1-3.5-.8L4 20l1.3-4.2a8 8 0 1 1 14.7-4.3Z" />
+                      <path strokeLinecap="round" d="M9 10.5h6M9 13.5h4" />
+                    </svg>
+                    WhatsApp
+                  </a>
                 </div>
               </article>
             ))}
