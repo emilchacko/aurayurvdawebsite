@@ -17,6 +17,7 @@ const indexablePaths = [
   "/contact/",
   "/doctor/",
   "/gallery/",
+  "/online-consultation/",
   "/store/",
   "/treatments/",
 ];
@@ -27,6 +28,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteConfig.siteUrl}${path}`,
       ...(path === "/ayurarogyam/"
         ? { lastModified: new Date("2026-10-14T00:00:00.000Z") }
+        : path === "/online-consultation/"
+        ? { lastModified: new Date("2026-12-03T00:00:00.000Z") }
         : path === "/blog/"
         ? {
             lastModified: new Date(

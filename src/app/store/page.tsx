@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
@@ -103,6 +104,11 @@ export default function StorePage() {
                   >
                     {product.action}
                   </a>
+                  {product.name === "Online Consultation" ? (
+                    <Link href="/online-consultation/" className="mt-2 inline-flex min-h-11 items-center justify-center text-center text-sm font-semibold text-[#214d3a] underline underline-offset-4">
+                      Learn about online consultations
+                    </Link>
+                  ) : null}
                 </div>
               </article>
             );

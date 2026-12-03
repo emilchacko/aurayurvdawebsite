@@ -8,6 +8,7 @@ const navItems = [
   { href: "/about", label: "About" },
   { href: "/ayurveda", label: "Ayurveda" },
   { href: "/treatments", label: "Treatments" },
+  { href: "/online-consultation", label: "Online consultation" },
   { href: "/blog", label: "Blog" },
   { href: "/store", label: "Store" },
   { href: "/doctor", label: "Doctor" },
@@ -37,7 +38,7 @@ export function Header() {
 
           <nav aria-label="Main navigation" className="hidden items-center gap-5 lg:flex">
             {navItems.map((item) => (
-              <Link key={item.href} href={item.href} className="text-sm font-medium text-[#34463b] transition hover:text-[#a05435]">
+              <Link key={item.href} href={item.href} className={`text-sm font-medium text-[#34463b] transition hover:text-[#a05435] ${item.href === "/online-consultation" ? "hidden xl:inline" : ""}`}>
                 {item.label}
               </Link>
             ))}

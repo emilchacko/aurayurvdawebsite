@@ -153,6 +153,9 @@ export default function Home() {
                 <a data-track-position="hero" data-treatment-name="general" href={getWhatsAppUrl(`Hello, I would like to enquire about a consultation at ${siteConfig.businessName}, Manjadi, Thiruvalla.`)} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#214d3a] px-6 text-sm font-semibold text-white transition hover:bg-[#183b2c]">
                   Chat with us on WhatsApp
                 </a>
+                <Link href="/online-consultation/" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#214d3a] bg-white px-6 text-sm font-semibold text-[#214d3a] transition hover:bg-[#edf2eb]">
+                  Online consultation
+                </Link>
                 <Link href="#treatments" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#b9c7b8] bg-white px-6 text-sm font-semibold text-[#214d3a]">
                   Explore treatments
                 </Link>
@@ -187,6 +190,24 @@ export default function Home() {
             <div><p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#a05435]">Clinic location</p><p className="mt-1 text-sm font-medium text-[#34463b]">{siteConfig.locationLabel}</p></div>
             <div><p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#a05435]">Speak directly</p><p className="mt-1 text-sm font-medium text-[#34463b]">Call or message the clinic</p></div>
             <div><p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#a05435]">First step</p><p className="mt-1 text-sm font-medium text-[#34463b]">Ask about an appointment</p></div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="bg-[#faf9f5] py-10 sm:py-14">
+        <Container>
+          <div className="grid gap-6 rounded-xl border border-[#d6e0d4] bg-[#edf2eb] p-5 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-10">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#a05435]">Care beyond the clinic</p>
+              <h2 className="mt-3 font-serif text-3xl leading-tight text-[#1d3026] sm:text-4xl">Ayurvedic consultation, wherever you are.</h2>
+              <p className="mt-3 max-w-2xl text-sm leading-7 text-[#58665c] sm:text-base">
+                Connect with {siteConfig.doctorName}, BAMS, from home. We welcome online consultation enquiries from across India, NRIs and people living abroad.
+                {siteConfig.englishConsultation ? ` ${siteConfig.englishConsultationText}` : ""}
+              </p>
+            </div>
+            <Link href="/online-consultation/" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#214d3a] px-6 text-center text-sm font-semibold text-white transition hover:bg-[#183b2c]">
+              Explore online consultations
+            </Link>
           </div>
         </Container>
       </section>
