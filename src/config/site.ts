@@ -65,6 +65,8 @@ export const siteConfig = {
     "https://www.google.com/maps/dir/?api=1&destination=9.3844839%2C76.5889257",
   googleMapsEmbedUrl:
     "https://maps.google.com/maps?q=AURA+Ayurveda,+TK+Rd,+Manjadi,+Thiruvalla,+Kerala+689105&output=embed",
+  googleMapsBusinessUrl:
+    "https://www.google.com/maps/search/?api=1&query=AURA%20Ayurveda%2C%20TK%20Rd%2C%20Manjadi%2C%20Thiruvalla%2C%20Kerala%20689105&query_place_id=ChIJEZfFsyMlBjsRuRFJupdGbR4",
   googleBusinessProfileReviewUrl: "https://share.google/tKnJchnqEmaezNX70",
   socialLinks: [
     "https://www.facebook.com/Drlidiya.thomas",

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { getWhatsAppUrl } from "@/lib/site";
 
@@ -13,9 +12,9 @@ export function StickyCta() {
           <a href={getWhatsAppUrl(`Hello, I would like to enquire about ${siteConfig.businessName} services.`)} data-track-position="floating" data-treatment-name="general" target="_blank" rel="noreferrer" className="flex min-h-11 items-center justify-center rounded-full bg-[#214d3a] text-xs font-semibold text-white">
             WhatsApp
           </a>
-          <Link href="/contact" className="flex min-h-11 items-center justify-center rounded-full border border-[#cbd4c9] bg-white text-xs font-semibold text-[#214d3a]">
+          <a href={siteConfig.googleMapsBusinessUrl} data-track-position="floating" target="_blank" rel="noreferrer" aria-label={`Visit ${siteConfig.businessName} on Google Maps`} className="flex min-h-11 items-center justify-center rounded-full border border-[#cbd4c9] bg-white text-xs font-semibold text-[#214d3a]">
             Visit us
-          </Link>
+          </a>
         </div>
       </div>
       <a
