@@ -43,6 +43,7 @@ export default function ContactPage() {
                 </a>
                 <a
                   href={getWhatsAppUrl(`Hello, I would like to enquire about ${siteConfig.businessName}. Please share appointment availability and visit details.`)}
+                  data-track-position="contact"
                   target="_blank"
                   rel="noreferrer"
                   className="flex min-h-14 items-center justify-center rounded-full border border-[#214d3a] bg-white px-4 py-2 text-center text-sm font-semibold text-[#214d3a]"
@@ -51,6 +52,7 @@ export default function ContactPage() {
                 </a>
                 <a
                   href={siteConfig.googleMapsUrl}
+                  data-track-action="directions"
                   target="_blank"
                   rel="noreferrer"
                   className="flex min-h-14 items-center justify-center rounded-full border border-[#214d3a] bg-white px-4 py-2 text-center text-sm font-semibold text-[#214d3a]"

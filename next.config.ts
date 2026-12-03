@@ -5,6 +5,9 @@ const isGitHubPagesBuild =
   process.env.GITHUB_REPOSITORY === "emilchacko/aurayurvdawebsite";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   ...(isGitHubPagesBuild ? { output: "export" as const } : {}),
   trailingSlash: true,
   images: {

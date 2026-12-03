@@ -7,9 +7,53 @@ declare global {
     gtag?: (
       command: "event",
       eventName: string,
-      parameters: { link_url: string; link_text: string },
+      parameters: Record<string, string>,
     ) => void;
   }
+}
+
+type TreatmentName =
+  | "skin"
+  | "hair"
+  | "prasavaraksha"
+  | "panchakarma"
+  | "womens_wellness"
+  | "general";
+
+const treatmentNames: TreatmentName[] = [
+  "skin",
+  "hair",
+  "prasavaraksha",
+  "panchakarma",
+  "womens_wellness",
+  "general",
+];
+
+function isTreatmentName(value: string): value is TreatmentName {
+  return treatmentNames.some((name) => name === value);
+}
+
+function getTreatmentName(link: HTMLAnchorElement, pagePath: string): TreatmentName {
+  const explicitName = link.dataset.treatmentName;
+  if (explicitName && isTreatmentName(explicitName)) {
+    return explicitName;
+  }
+
+  const value = `${pagePath} ${link.href} ${link.textContent ?? ""}`.toLowerCase();
+  if (/prasavaraksha|postnatal/.test(value)) return "prasavaraksha";
+  if (/panchakarma/.test(value)) return "panchakarma";
+  if (/women|womens|women's/.test(value)) return "womens_wellness";
+  if (/hair|scalp|dandruff/.test(value)) return "hair";
+  if (/skin|acne/.test(value)) return "skin";
+  return "general";
+}
+
+function getPageCategory(path: string) {
+  if (path === "/") return "home";
+  if (path.startsWith("/treatments/")) return "treatment";
+  if (path.startsWith("/blog/") || path.startsWith("/ml/blog/")) return "blog";
+  if (path.startsWith("/contact")) return "contact";
+  return "other";
 }
 
 export function ClinicActionTracking() {
@@ -25,28 +69,27 @@ export function ClinicActionTracking() {
       }
 
       const href = link.getAttribute("href") ?? "";
-      const label = `${link.textContent ?? ""} ${link.getAttribute("aria-label") ?? ""}`.trim();
-      const bookingContext = `${label} ${new URL(link.href).searchParams.get("text") ?? ""}`;
-      const actions: string[] = [];
+      const pagePath = window.location.pathname;
+      const eventParameters = {
+        page_path: pagePath,
+        button_position:
+          link.dataset.trackPosition ??
+          (link.closest("header") ? "header" : link.closest(".fixed") ? "floating" : "content"),
+        page_category: getPageCategory(pagePath),
+      };
 
-      if (href.startsWith("tel:")) {
-        actions.push("call");
-      }
       if (href.startsWith("https://wa.me/")) {
-        actions.push("whatsapp");
-      }
-      if (/\b(direction|directions|open map|get directions)\b/i.test(label)) {
-        actions.push("directions");
-      }
-      if (link.dataset.trackAction === "booking" || /\b(book|booking|appointment|consultation)\b/i.test(bookingContext)) {
-        actions.push("booking");
-      }
-
-      for (const action of actions) {
-        window.gtag?.("event", `clinic_${action}_click`, {
-          link_url: link.href,
-          link_text: label,
+        window.gtag?.("event", "whatsapp_click", {
+          ...eventParameters,
+          treatment_name: getTreatmentName(link, pagePath),
         });
+      } else if (href.startsWith("tel:")) {
+        window.gtag?.("event", "phone_click", eventParameters);
+      } else if (
+        link.dataset.trackAction === "directions" ||
+        /(?:google\.[a-z.]+\/(?:maps|url)|maps\.google|share\.google)/i.test(href)
+      ) {
+        window.gtag?.("event", "directions_click", eventParameters);
       }
     }
 

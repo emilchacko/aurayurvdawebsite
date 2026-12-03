@@ -151,6 +151,7 @@ function renderBlock(block: BlogBlock, locale: ArticleLocale) {
             </a>
             <a
               href={getWhatsAppUrl(block.whatsappMessage ?? t.whatsappMessage)}
+              data-track-position="blog_footer"
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/70 px-5 text-sm font-semibold text-white"
@@ -231,6 +232,7 @@ export function ArticleView({
 }) {
   const t = strings[locale];
   const ml = locale === "ml";
+  const hasArticleContactCta = post.body.sections.some(hasContactCta);
   const canonical = `${siteConfig.siteUrl}${articlePath(post.slug, locale)}`;
   const breadcrumbItems = [
     { name: t.home, item: `${siteConfig.siteUrl}/` },
@@ -471,6 +473,26 @@ export function ArticleView({
               treatmentSlugs={post.relatedTreatments}
               heading={t.relatedTreatments}
             />
+
+            {!hasArticleContactCta ? (
+              <section className="rounded-xl bg-[#edf0e8] p-5 sm:p-7">
+                <h2 className="font-serif text-2xl text-[#1d3026]">
+                  Discuss your concern with the doctor
+                </h2>
+                <p className="mt-3 text-sm leading-7 text-[#58665c]">
+                  Would you like to discuss your concern with {siteConfig.doctorName}? Contact {siteConfig.businessName} in {siteConfig.locationLabel} on WhatsApp.
+                </p>
+                <a
+                  href={getWhatsAppUrl(`Hello, I read about ${post.title} and would like to ask a question at ${siteConfig.businessName}.`)}
+                  data-track-position="blog_footer"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 inline-flex min-h-12 items-center justify-center rounded-full bg-[#214d3a] px-5 text-sm font-semibold text-white"
+                >
+                  Ask the clinic on WhatsApp
+                </a>
+              </section>
+            ) : null}
 
             {ml ? (
               <p>

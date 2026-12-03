@@ -91,6 +91,7 @@ export function KalariVarmaPage() {
             <div className="mt-6 grid gap-3 sm:flex sm:flex-wrap">
               <a
                 href={whatsappLink}
+                data-track-position="treatment_content"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#214d3a] px-5 text-sm font-semibold text-white"
@@ -283,6 +284,7 @@ export function KalariVarmaPage() {
                 </a>
                 <a
                   href={whatsappLink}
+                  data-track-position="treatment_content"
                   target="_blank"
                   rel="noreferrer"
                   className="font-semibold text-[#214d3a] underline underline-offset-4"

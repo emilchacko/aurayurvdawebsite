@@ -117,26 +117,25 @@ export default function Home() {
       <section className="bg-[#edf0e8]">
         <Container>
           <div className="grid items-center gap-8 py-8 sm:py-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:py-16">
-            <div className="order-2 lg:order-1">
+            <div className="order-1 lg:order-1">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#a05435]">Ayurvedic clinic · {siteConfig.locationLabel}</p>
               <h1 className="mt-4 max-w-2xl font-serif text-4xl leading-[1.08] text-[#1d3026] sm:text-5xl lg:text-[3.5rem]">
-                A doctor-led conversation about your wellbeing.
+                Natural Ayurvedic Care for Skin, Hair &amp; Overall Wellness
               </h1>
               <p className="mt-5 max-w-xl text-base leading-7 text-[#58665c] sm:text-lg sm:leading-8">
-                Meet {siteConfig.doctorName} at {siteConfig.businessName} in {siteConfig.locationLabel}. Explore Ayurvedic consultations, hair and skin care, therapies and women’s wellness.
+                Personalised Ayurvedic consultations and wellness care with {siteConfig.doctorName}, BAMS, at {siteConfig.businessName}, Manjadi, Thiruvalla.
               </p>
               <div className="mt-7 grid gap-3 sm:flex sm:flex-wrap">
-                <a href={getWhatsAppUrl(`Hello, I would like to ask about booking a consultation at ${siteConfig.businessName} in ${siteConfig.locationLabel}.`)} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#214d3a] px-6 text-sm font-semibold text-white transition hover:bg-[#183b2c]">
-                  Ask about an appointment
+                <a data-track-position="hero" data-treatment-name="general" href={getWhatsAppUrl(`Hello, I would like to enquire about a consultation at ${siteConfig.businessName}, Manjadi, Thiruvalla.`)} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#214d3a] px-6 text-sm font-semibold text-white transition hover:bg-[#183b2c]">
+                  Chat with us on WhatsApp
                 </a>
-                <a href={siteConfig.googleMapsUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#b9c7b8] bg-white px-6 text-sm font-semibold text-[#214d3a]">
-                  Get directions
-                </a>
-                <Link href="/store" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#a05435] bg-white px-6 text-sm font-semibold text-[#8d462f]">
-                  Browse the store
+                <Link href="#treatments" className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#b9c7b8] bg-white px-6 text-sm font-semibold text-[#214d3a]">
+                  Explore treatments
                 </Link>
               </div>
-              <p className="mt-4 text-sm text-[#58665c]">Prefer to call? <a className="font-semibold text-[#214d3a] underline underline-offset-4" href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>{siteConfig.phone}</a></p>
+              <p className="mt-3 text-sm text-[#58665c]">
+                Skin and hair care · Postnatal care · Panchakarma · Wellness
+              </p>
               {siteConfig.englishConsultation ? (
                 <p className="mt-2 text-sm text-[#58665c]">
                   {siteConfig.englishConsultationLabel}.
@@ -144,13 +143,14 @@ export default function Home() {
               ) : null}
             </div>
 
-            <div className="relative order-1 mx-auto w-full max-w-md lg:order-2 lg:max-w-none">
+            <div className="relative order-2 mx-auto w-full max-w-md lg:order-2 lg:max-w-none">
               <div className="aspect-[4/4.3] overflow-hidden rounded-t-[12rem] rounded-b-xl bg-[#d7e0d5] sm:aspect-[4/3.4] lg:aspect-[4/4.3]">
-                <Image src={withBasePath(doctor.photo)} alt={`${siteConfig.doctorName} at ${siteConfig.businessName}`} width={768} height={768} priority sizes="(max-width: 1023px) 100vw, 45vw" className="h-full w-full object-cover object-top" />
+                <Image src={withBasePath(doctor.photo)} alt={`${siteConfig.doctorName} at ${siteConfig.businessName}`} width={768} height={768} sizes="(max-width: 1023px) 100vw, 45vw" className="h-full w-full object-cover object-top" />
               </div>
               <div className="absolute inset-x-3 bottom-3 rounded-lg bg-[#faf9f5]/95 p-4 shadow-sm sm:inset-x-5 sm:bottom-5 sm:p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#a05435]">Your Ayurveda doctor</p>
-                <p className="mt-1 text-sm text-[#58665c]">{siteConfig.locationLabel}</p>
+                <p className="mt-1 text-sm font-medium text-[#34463b]">{siteConfig.doctorName} · BAMS</p>
+                <p className="text-sm text-[#58665c]">Aura Ayurveda · Manjadi, Thiruvalla</p>
               </div>
             </div>
           </div>
@@ -196,7 +196,7 @@ export default function Home() {
         </Container>
       </section>
 
-      <section className="py-12 sm:py-16">
+      <section id="treatments" className="py-12 sm:py-16">
         <Container>
           <SectionHeading
             eyebrow="Treatments"
@@ -254,7 +254,7 @@ export default function Home() {
               <SectionHeading
                 eyebrow="Meet the doctor"
                 title={`Meet ${siteConfig.doctorName}.`}
-                description={`Meet the doctor at ${siteConfig.businessName}.`}
+                description={`${siteConfig.doctorName}, BAMS, welcomes you to discuss your concerns and questions at ${siteConfig.businessName}.`}
               />
 
               <p className="mt-5 max-w-xl text-sm leading-7 text-[#58665c]">Learn about the consultation process and what to expect. The doctor plans care after an individual assessment.</p>
@@ -288,9 +288,9 @@ export default function Home() {
       <section id="locations" className="py-12 sm:py-16">
         <Container>
           <SectionHeading
-            eyebrow="Visit us in Thiruvalla"
-            title="Find both clinic locations."
-            description="Choose the Aura Ayurveda clinic in Thiruvalla or Ayurarogyam near Thiruvalla. Check the hours for your chosen location before visiting."
+            eyebrow="Visit Aura Ayurveda in Manjadi"
+            title="Find the right clinic location."
+            description="Aura Ayurveda is in Manjadi, Thiruvalla. Ayurarogyam is a separate sister clinic in Manakachira; check the location and hours before visiting."
           />
           <div className="mt-7">
             <LocationMapCards />
@@ -343,7 +343,7 @@ export default function Home() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#dfeae1]">Ready when you are</p>
             <h2 className="mt-3 max-w-2xl font-serif text-4xl sm:text-5xl">Ready to begin your Ayurvedic wellness journey?</h2>
             <div className="mt-6 grid gap-3 sm:flex sm:flex-wrap">
-              <a href={getWhatsAppUrl(`Hello, I would like to ask about booking an Ayurvedic consultation at ${siteConfig.businessName} in ${siteConfig.locationLabel}.`)} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-5 text-sm font-semibold text-[#214d3a]">Ask about a consultation</a>
+              <a data-track-position="home_footer" data-treatment-name="general" href={getWhatsAppUrl(`Hello, I would like to enquire about an Ayurvedic consultation at ${siteConfig.businessName} in ${siteConfig.locationLabel}.`)} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-5 text-sm font-semibold text-[#214d3a]">Ask about a consultation</a>
               <Button href="/contact" variant="secondary" className="min-h-12">Visit and contact details</Button>
             </div>
           </div>

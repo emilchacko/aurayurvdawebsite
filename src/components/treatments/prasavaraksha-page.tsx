@@ -129,6 +129,8 @@ export function PrasavarakshaPage() {
               </a>
               <a
                 href={whatsappLink}
+                data-track-position="treatment_content"
+                data-treatment-name="prasavaraksha"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#214d3a] bg-white px-5 text-sm font-semibold text-[#214d3a] transition hover:bg-[#edf0e8]"
@@ -339,6 +341,8 @@ export function PrasavarakshaPage() {
             </p>
             <a
               href={whatsappLink}
+              data-track-position="treatment_content"
+              data-treatment-name="prasavaraksha"
               target="_blank"
               rel="noreferrer"
               className="mt-4 inline-flex min-h-11 items-center font-semibold text-[#214d3a] underline underline-offset-4"
@@ -431,6 +435,8 @@ export function PrasavarakshaPage() {
                     <dd>
                       <a
                         href={whatsappLink}
+                        data-track-position="treatment_content"
+                        data-treatment-name="prasavaraksha"
                         target="_blank"
                         rel="noreferrer"
                         className="underline underline-offset-4"
@@ -485,6 +491,8 @@ export function PrasavarakshaPage() {
               </a>
               <a
                 href={whatsappLink}
+                data-track-position="treatment_content"
+                data-treatment-name="prasavaraksha"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/70 px-5 text-sm font-semibold text-white transition hover:bg-white/10"
