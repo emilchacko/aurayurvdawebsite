@@ -71,11 +71,11 @@ export const blogPosts: readonly BlogPost[] = [
   {
     slug: "pcos-indian-women-living-abroad",
     title:
-      "PCOS in Indian Women Living Abroad: Symptoms, Lifestyle and an Ayurvedic Perspective",
+      "PCOS/PCOD in Indian Women Living Abroad: Symptoms, Lifestyle and an Ayurvedic Perspective",
     metaTitle:
-      "PCOS in Indian Women Abroad | Ayurvedic Wellness",
+      "PCOS/PCOD in Indian Women Abroad | Ayurvedic Wellness",
     description:
-      "Learn about PCOS symptoms, lifestyle management and the Ayurvedic approach to women's wellness. Explore personalised care at Aura Ayurveda, Kerala.",
+      "Learn about PCOS/PCOD symptoms, lifestyle management and the Ayurvedic approach to women's wellness. Explore personalised care at Aura Ayurveda, Kerala.",
     publishedDate: "2026-12-22",
     updatedDate: "2026-12-22",
     author: {
@@ -91,17 +91,21 @@ export const blogPosts: readonly BlogPost[] = [
     },
     body: {
       hook:
-        "Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting women during their reproductive years. It can influence menstrual cycles, skin, hair, weight, fertility and overall wellbeing.",
+        "Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting women during their reproductive years. It can influence menstrual cycles, skin, hair, weight, fertility and overall wellbeing. The term PCOD is also commonly used, so it is important to understand what it means and to confirm the underlying diagnosis with a healthcare professional.",
       internationalTerms: "",
       introduction:
         "For Indian women living in countries such as the USA, UK, Canada and UAE, maintaining a healthy routine while managing PCOS can sometimes be challenging. Changes in food habits, demanding work schedules, stress, sleep patterns and reduced physical activity can influence overall health. Ayurveda offers a holistic approach to women's wellness, considering individual constitution, digestion, nutrition, daily routines and lifestyle. In this article, we explore PCOS, its common symptoms, lifestyle considerations and how personalised Ayurvedic care can support women's overall wellbeing.",
       sections: [
         {
-          heading: "What is PCOS?",
+          heading: "What is PCOS, and how is PCOD used?",
           blocks: [
             {
               type: "paragraph",
               text: "PCOS stands for Polycystic Ovary Syndrome. It is a hormonal condition associated with irregular ovulation and, in many women, increased androgen levels.",
+            },
+            {
+              type: "paragraph",
+              text: "PCOD is a common lay or older term used in India and elsewhere. It is not the standard medical name for PCOS, and people may use it in different ways. It is sometimes used to describe polycystic ovarian appearance seen on ultrasound or, loosely, PCOS symptoms. Ultrasound findings alone do not confirm PCOS. A healthcare professional should consider menstrual history, clinical symptoms and appropriate hormonal findings.",
             },
             {
               type: "paragraph",
@@ -425,6 +429,11 @@ export const blogPosts: readonly BlogPost[] = [
       ],
     },
     faq: [
+      {
+        question: "Is PCOD the same as PCOS?",
+        answer:
+          "PCOD is a commonly used term, but it is not the standard medical name for PCOS and can be used differently. It may refer to ovarian cysts or polycystic ovarian appearance, while PCOS is a hormonal and metabolic syndrome diagnosed by an appropriate clinical assessment. An ultrasound alone does not confirm PCOS.",
+      },
       {
         question: "What are the common symptoms of PCOS?",
         answer:
