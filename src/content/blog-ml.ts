@@ -1,6 +1,10 @@
 import { siteConfig } from "@/config/site";
 import { blogPosts, type BlogBlock, type BlogPost } from "@/content/blog";
 
+const hiddenMalayalamPostSlugs = new Set([
+  "why-does-my-child-keep-getting-fever",
+]);
+
 type BlockOverlay = {
   text?: string;
   before?: string;
@@ -1446,6 +1450,10 @@ function localize(post: BlogPost, overlay: PostOverlay): BlogPost {
 }
 
 export function getMalayalamPost(slug: string): BlogPost | undefined {
+  if (hiddenMalayalamPostSlugs.has(slug)) {
+    return undefined;
+  }
+
   const post = blogPosts.find((entry) => entry.slug === slug);
   const overlay = overlays[slug];
 
@@ -1453,5 +1461,8 @@ export function getMalayalamPost(slug: string): BlogPost | undefined {
 }
 
 export const malayalamPostSlugs = blogPosts
-  .filter((post) => overlays[post.slug])
+  .filter(
+    (post) =>
+      overlays[post.slug] && !hiddenMalayalamPostSlugs.has(post.slug),
+  )
   .map((post) => post.slug);
