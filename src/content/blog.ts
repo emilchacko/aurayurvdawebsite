@@ -69,6 +69,428 @@ export type BlogPost = {
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "pcos-indian-women-living-abroad",
+    title:
+      "PCOS in Indian Women Living Abroad: Symptoms, Lifestyle and an Ayurvedic Perspective",
+    metaTitle:
+      "PCOS in Indian Women Abroad | Ayurvedic Wellness",
+    description:
+      "Learn about PCOS symptoms, lifestyle management and the Ayurvedic approach to women's wellness. Explore personalised care at Aura Ayurveda, Kerala.",
+    publishedDate: "2026-12-22",
+    updatedDate: "2026-12-22",
+    author: {
+      type: "Organization",
+      name: siteConfig.businessName,
+      url: siteConfig.siteUrl,
+    },
+    heroImage: {
+      src: "/images/focus-areas/womens-wellness.png",
+      alt: "Indian woman exploring women's wellness and healthy lifestyle practices",
+      width: 1152,
+      height: 768,
+    },
+    body: {
+      hook:
+        "Polycystic Ovary Syndrome (PCOS) is a common hormonal and metabolic condition affecting women during their reproductive years. It can influence menstrual cycles, skin, hair, weight, fertility and overall wellbeing.",
+      internationalTerms: "",
+      introduction:
+        "For Indian women living in countries such as the USA, UK, Canada and UAE, maintaining a healthy routine while managing PCOS can sometimes be challenging. Changes in food habits, demanding work schedules, stress, sleep patterns and reduced physical activity can influence overall health. Ayurveda offers a holistic approach to women's wellness, considering individual constitution, digestion, nutrition, daily routines and lifestyle. In this article, we explore PCOS, its common symptoms, lifestyle considerations and how personalised Ayurvedic care can support women's overall wellbeing.",
+      sections: [
+        {
+          heading: "What is PCOS?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "PCOS stands for Polycystic Ovary Syndrome. It is a hormonal condition associated with irregular ovulation and, in many women, increased androgen levels.",
+            },
+            {
+              type: "paragraph",
+              text: "Androgens are hormones naturally produced by women as well as men. Higher androgen levels may contribute to acne, excessive facial hair and thinning hair on the scalp.",
+            },
+            {
+              type: "paragraph",
+              text: "PCOS is also associated with insulin resistance in some women, which can influence blood sugar regulation and metabolic health.",
+            },
+            {
+              type: "paragraph",
+              text: "Despite its name, not every woman with PCOS has ovarian cysts. Diagnosis involves considering menstrual patterns, clinical symptoms, hormonal findings and, where appropriate, ultrasound investigations.",
+            },
+            {
+              type: "paragraph",
+              text: "According to the World Health Organization, PCOS affects an estimated 10–13% of reproductive-aged women worldwide.",
+            },
+          ],
+        },
+        {
+          heading: "Common symptoms of PCOS",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "PCOS affects women differently. Understanding individual symptoms is important for choosing an appropriate care approach.",
+            },
+            {
+              type: "subheading",
+              text: "1. Irregular menstrual cycles",
+            },
+            {
+              type: "paragraph",
+              text: "Periods may become irregular, less frequent or stop for extended periods. This can happen when ovulation does not occur regularly.",
+            },
+            {
+              type: "subheading",
+              text: "2. Hair fall and thinning",
+            },
+            {
+              type: "paragraph",
+              text: "Hormonal changes can contribute to female-pattern hair thinning, particularly around the crown and central scalp. Hair changes can affect confidence and emotional wellbeing. Nutritional deficiencies and thyroid conditions can also contribute to hair loss.",
+            },
+            {
+              type: "subheading",
+              text: "3. Acne and oily skin",
+            },
+            {
+              type: "paragraph",
+              text: "Some women experience persistent acne, oily skin and breakouts, particularly around the jawline, chin and lower face.",
+            },
+            {
+              type: "subheading",
+              text: "4. Weight changes",
+            },
+            {
+              type: "paragraph",
+              text: "Some women experience weight gain or difficulty managing weight. Insulin resistance and metabolic factors may contribute, although PCOS can also occur in women who are not overweight.",
+            },
+            {
+              type: "subheading",
+              text: "5. Difficulty conceiving",
+            },
+            {
+              type: "paragraph",
+              text: "Irregular ovulation can make conception more difficult for some women. Many women with PCOS can conceive with appropriate care and support.",
+            },
+          ],
+        },
+        {
+          heading:
+            "Why managing PCOS can be challenging when living abroad",
+          blocks: [
+            {
+              type: "subheading",
+              text: "Changes in food habits",
+            },
+            {
+              type: "paragraph",
+              text: "Moving away from familiar home-cooked meals can change eating patterns. Frequent takeaway meals, processed foods and irregular meal timings may make it harder to maintain balanced nutrition.",
+            },
+            {
+              type: "subheading",
+              text: "Sedentary work routines",
+            },
+            {
+              type: "paragraph",
+              text: "Long working hours and desk-based jobs can reduce daily physical activity. Regular movement, walking and strength-based exercise can support metabolic health.",
+            },
+            {
+              type: "subheading",
+              text: "Stress and sleep disruption",
+            },
+            {
+              type: "paragraph",
+              text: "Work responsibilities, family commitments and changing schedules can affect sleep and overall wellbeing. Consistent routines and relaxation practices can help support a healthier lifestyle.",
+            },
+            {
+              type: "subheading",
+              text: "Maintaining healthcare continuity",
+            },
+            {
+              type: "paragraph",
+              text: "Women living abroad may find it difficult to maintain regular healthcare appointments. Keeping records of menstrual cycles, symptoms, investigations and current medicine can make consultations more productive.",
+            },
+          ],
+        },
+        {
+          heading:
+            "Understanding PCOS through the Ayurvedic perspective",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurveda views women's health as an interconnected relationship between the body, mind, digestion, nutrition and daily habits.",
+            },
+            {
+              type: "paragraph",
+              text: "Rather than approaching every woman with the same treatment plan, Ayurveda considers individual constitution and patterns of health. Three important principles are Vata, Pitta and Kapha.",
+            },
+            {
+              type: "subheading",
+              text: "Vata",
+            },
+            {
+              type: "paragraph",
+              text: "Vata is associated with movement and regulation of bodily functions. In Ayurvedic understanding, its balance is considered important for natural physiological rhythms and bodily activities.",
+            },
+            {
+              type: "subheading",
+              text: "Pitta",
+            },
+            {
+              type: "paragraph",
+              text: "Pitta is associated with transformation and metabolic processes. It plays an important role in traditional Ayurvedic explanations of digestion and metabolism.",
+            },
+            {
+              type: "subheading",
+              text: "Kapha",
+            },
+            {
+              type: "paragraph",
+              text: "Kapha is associated with structure, stability and nourishment. Ayurvedic practitioners consider its balance when assessing individual patterns of health.",
+            },
+            {
+              type: "paragraph",
+              text: "An Ayurvedic assessment considers these principles alongside a woman's symptoms, health history, digestion, lifestyle and overall constitution. This individualised approach helps the practitioner develop recommendations suited to the person's needs rather than following a generic routine.",
+            },
+          ],
+        },
+        {
+          heading: "How Ayurvedic care can support women's wellness",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurvedic practice places importance on maintaining healthy daily routines and supporting overall wellbeing.",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Personalised dietary recommendations.",
+                "Daily routines based on individual constitution.",
+                "Digestive health and nutritional habits.",
+                "Appropriate traditional Ayurvedic therapies.",
+                "Relaxation practices and stress management.",
+                "Sleep and physical activity routines.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "At Aura Ayurveda, the intention is to understand each woman's concerns and recommend an appropriate individualised approach.",
+            },
+            {
+              type: "paragraph",
+              text: "Women with PCOS should also maintain appropriate gynaecological and metabolic health assessments. Ayurvedic care can be incorporated into an overall healthcare plan, with attention to current medicines, pregnancy plans and individual medical circumstances.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "Learn more about ",
+              linkText: "an individual Ayurvedic consultation",
+              href: "/ayurveda/",
+              after:
+                " or explore the clinic's doctor profile before arranging care.",
+            },
+          ],
+        },
+        {
+          heading:
+            "Lifestyle habits that can support women with PCOS",
+          blocks: [
+            {
+              type: "subheading",
+              text: "1. Maintain balanced eating habits",
+            },
+            {
+              type: "paragraph",
+              text: "Traditional Indian foods can be incorporated into a balanced diet even when living abroad. Include vegetables and fibre-rich foods, choose whole grains where suitable, include adequate protein from pulses, beans, eggs, fish or preferred foods, reduce highly processed foods and sugary drinks, and maintain regular meal patterns.",
+            },
+            {
+              type: "paragraph",
+              text: "Dietary recommendations should be individualised rather than following restrictive or extreme diets. If you have diabetes or another health condition, discuss diet changes with your clinician.",
+            },
+            {
+              type: "subheading",
+              text: "2. Include regular physical activity",
+            },
+            {
+              type: "paragraph",
+              text: "Regular movement supports metabolic health and overall fitness. Walking, appropriate strength training, yoga and enjoyable activities can all be considered. Consistency is more valuable than an extreme exercise routine.",
+            },
+            {
+              type: "subheading",
+              text: "3. Prioritise sleep",
+            },
+            {
+              type: "paragraph",
+              text: "A regular sleep schedule supports physical and emotional wellbeing. Try consistent sleeping and waking times, reduce excessive screen exposure before bedtime and create a comfortable sleeping environment.",
+            },
+            {
+              type: "subheading",
+              text: "4. Make time for relaxation",
+            },
+            {
+              type: "paragraph",
+              text: "Gentle breathing exercises, meditation, spending time outdoors and maintaining family and social connections can support stress management and a healthier balance between work and rest.",
+            },
+          ],
+        },
+        {
+          heading:
+            "Personalised Ayurvedic women's wellness at Aura Ayurveda",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "At Aura Ayurveda, Manjadi, Thiruvalla, Kerala, we believe that every woman's health journey is different.",
+            },
+            {
+              type: "paragraph",
+              text: "Dr. Lidiya Thomas, BAMS, approaches women's wellness through an individualised Ayurvedic perspective, considering health history, lifestyle, dietary habits and personal concerns.",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Individualised Ayurvedic wellness consultations.",
+                "Dietary and daily routine guidance.",
+                "Traditional Ayurvedic therapies where appropriate.",
+                "Lifestyle recommendations for long-term wellbeing.",
+                "Guidance on maintaining healthy routines.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "For Indian women living abroad, Kerala can also be an opportunity to reconnect with traditional healthcare practices during visits home.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "Plan care after reviewing ",
+              linkText: "Dr. Lidiya Thomas's profile",
+              href: "/doctor/",
+              after:
+                ", and contact the clinic to enquire about consultation and suitable in-person treatment arrangements.",
+            },
+          ],
+        },
+        {
+          heading: "When should you seek medical assessment?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Persistent or significant symptoms should be evaluated appropriately. Seek medical assessment if you experience persistently irregular or absent periods, unexplained or worsening hair thinning, persistent acne or excessive facial hair, difficulty conceiving, unexplained weight changes or symptoms suggesting high blood sugar.",
+            },
+            {
+              type: "paragraph",
+              text: "Women diagnosed with PCOS may benefit from periodic assessment of blood glucose, cholesterol and blood pressure. Maintain communication with a gynaecologist or treating healthcare professional so all aspects of your health receive appropriate attention.",
+            },
+          ],
+        },
+        {
+          heading: "Medical references",
+          blocks: [
+            {
+              type: "linkedParagraph",
+              before: "WHO overview: ",
+              linkText: "Polycystic ovary syndrome",
+              href: "https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome",
+              after: ".",
+            },
+            {
+              type: "linkedParagraph",
+              before: "International evidence and recommendations: ",
+              linkText: "International Evidence-based Guideline for PCOS",
+              href: "https://www.monash.edu/medicine/mchri/pcos/guideline",
+              after: ".",
+            },
+          ],
+        },
+        {
+          heading: "Have questions about women's wellness?",
+          afterArticle: true,
+          blocks: [
+            {
+              type: "contactCta",
+              text: "Have questions about women's wellness and Ayurveda? Contact Aura Ayurveda in Thiruvalla.",
+              whatsappMessage:
+                "Hello Aura Ayurveda, I read your article about PCOS and women's wellness. I would like to know more about your consultation options.",
+              whatsappLabel: "Enquire on WhatsApp",
+            },
+          ],
+        },
+        {
+          heading: "Final thoughts",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "PCOS is a condition that deserves attention, understanding and consistent care. Every woman's experience is different. An approach that considers individual health patterns, nutrition, daily routines and overall wellbeing can help women make more informed choices.",
+            },
+            {
+              type: "paragraph",
+              text: "Ayurveda offers a longstanding holistic tradition of personalised healthcare and women's wellness. At Aura Ayurveda, we welcome women who wish to understand their health better and explore appropriate Ayurvedic approaches to wellbeing.",
+            },
+          ],
+        },
+      ],
+    },
+    faq: [
+      {
+        question: "What are the common symptoms of PCOS?",
+        answer:
+          "Common symptoms include irregular periods, acne, excess facial or body hair, scalp hair thinning, weight changes and difficulty conceiving. Symptoms vary between individuals.",
+      },
+      {
+        question: "Can PCOS occur in women who are not overweight?",
+        answer:
+          "Yes. PCOS can affect women of different body sizes. Being overweight is not necessary for diagnosis.",
+      },
+      {
+        question: "Does PCOS cause hair fall?",
+        answer:
+          "Hormonal changes associated with PCOS can contribute to female-pattern hair thinning. Individual assessment can help identify contributing factors.",
+      },
+      {
+        question: "Can lifestyle changes help women with PCOS?",
+        answer:
+          "Balanced nutrition, regular physical activity, healthy sleep and sustainable daily routines are important parts of managing PCOS and supporting overall health.",
+      },
+      {
+        question: "How can Ayurveda help women with PCOS?",
+        answer:
+          "Ayurveda takes an individualised approach, considering constitution, digestion, diet, daily routine and overall wellbeing. An Ayurvedic practitioner may recommend suitable dietary guidance, lifestyle modifications and traditional therapies based on individual assessment.",
+      },
+      {
+        question: "Can women with PCOS become pregnant?",
+        answer:
+          "Yes. Many women with PCOS can conceive naturally or with appropriate medical assistance. Women experiencing difficulty conceiving should seek advice from a gynaecologist or fertility specialist.",
+      },
+      {
+        question: "Can I contact Aura Ayurveda if I live in the USA?",
+        answer:
+          "You can contact Aura Ayurveda in Thiruvalla to enquire about available services and consultation arrangements. Any remote patient-specific consultation must comply with applicable professional and healthcare regulations.",
+      },
+      {
+        question: "Does every woman with PCOS have ovarian cysts?",
+        answer:
+          "No. Ovarian cysts are not essential for a PCOS diagnosis. Diagnosis considers menstrual, hormonal and other clinical findings.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/ayurveda/",
+        label: "Learn about Ayurvedic consultations",
+      },
+      {
+        href: "/doctor/",
+        label: "Meet Dr. Lidiya Thomas",
+      },
+      {
+        href: "/blog/",
+        label: "Browse the Aura Ayurveda blog",
+      },
+      {
+        href: "/contact/",
+        label: "Contact Aura Ayurveda",
+      },
+    ],
+    relatedTreatments: [
+      "udvarthanam",
+      "ayurvedic-acne-treatment",
+      "panchakarma-massage",
+    ],
+  },
+  {
     slug: "udvarthanam-weight-management-thiruvalla",
     title: "Udvarthanam: An Ayurvedic Approach to Weight Management",
     metaTitle: "Udvarthanam for Weight Management in Thiruvalla | Aura Ayurveda",

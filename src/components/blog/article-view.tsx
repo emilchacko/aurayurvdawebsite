@@ -108,18 +108,24 @@ function renderBlock(block: BlogBlock, locale: ArticleLocale) {
         <h3 className="font-serif text-2xl text-[#1d3026]">{block.text}</h3>
       );
     case "linkedParagraph":
-      return (
-        <p key={block.linkText} className="text-base leading-7 text-[#46564b]">
-          {block.before}
-          <Link
-            href={block.href}
-            className="font-semibold text-[#214d3a] underline underline-offset-4"
-          >
-            {block.linkText}
-          </Link>
-          {block.after}
-        </p>
-      );
+      {
+        const external = block.href.startsWith("http://") || block.href.startsWith("https://");
+
+        return (
+          <p key={block.linkText} className="text-base leading-7 text-[#46564b]">
+            {block.before}
+            <Link
+              href={block.href}
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
+              className="font-semibold text-[#214d3a] underline underline-offset-4"
+            >
+              {block.linkText}
+            </Link>
+            {block.after}
+          </p>
+        );
+      }
     case "orderedList":
     case "unorderedList": {
       const List = block.type === "orderedList" ? "ol" : "ul";

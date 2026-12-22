@@ -27,7 +27,10 @@ export const treatments: Treatment[] = [
     category: "Weight Management",
     image: "/images/blog/weight-management-waist-measurement.jpg",
     imageAlt: "A person having their waist measured; illustrative photo",
-    relatedPosts: ["udvarthanam-weight-management-thiruvalla"],
+    relatedPosts: [
+      "udvarthanam-weight-management-thiruvalla",
+      "pcos-indian-women-living-abroad",
+    ],
     updatedDate: "2026-12-03",
   },
   {
@@ -61,7 +64,7 @@ export const treatments: Treatment[] = [
     category: "Massage & Therapies",
     image: "/images/focus-areas/ayurvedic-therapies.jpg",
     imageAlt: "Ayurvedic massage therapy, illustrative image",
-    relatedPosts: [],
+    relatedPosts: ["pcos-indian-women-living-abroad"],
   },
   {
     slug: "back-pain-joint-pain-care",
@@ -152,7 +155,10 @@ export const treatments: Treatment[] = [
     category: "Skin Care",
     image: "/images/focus-areas/skin-wellness.jpg",
     imageAlt: "Facial skin care, illustrative image",
-    relatedPosts: ["ayurvedic-skincare-different-skin-types-prakriti"],
+    relatedPosts: [
+      "ayurvedic-skincare-different-skin-types-prakriti",
+      "pcos-indian-women-living-abroad",
+    ],
   },
   {
     slug: "ayurvedic-hair-spa",
