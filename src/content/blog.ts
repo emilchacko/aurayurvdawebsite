@@ -1898,4 +1898,241 @@ export const blogPosts: readonly BlogPost[] = [
     ],
     relatedTreatments: [],
   },
+  {
+    slug: "why-does-my-child-keep-getting-fever",
+    title:
+      "Why Does My Child Keep Getting Fever? Understanding Frequent Infections and Children's Wellbeing",
+    metaTitle:
+      "Why Does My Child Keep Getting Fever? | Aura Ayurveda",
+    description:
+      "Understand common reasons for frequent fever, colds and infections in children, alongside nutrition, sleep, routine and the Ayurvedic approach to children's wellbeing.",
+    publishedDate: "2026-12-22",
+    updatedDate: "2026-12-22",
+    author: {
+      type: "Organization",
+      name: siteConfig.businessName,
+      url: siteConfig.siteUrl,
+    },
+    heroImage: {
+      src: "/images/blog/child-frequent-fever-wellness.jpg",
+      alt: "A mother caring for her sick child at home during a fever",
+      width: 1289,
+      height: 860,
+    },
+    body: {
+      hook:
+        "Every parent wants to see their child active, happy and healthy. One month it is a fever, the next it is a cold or cough, followed by another few days away from school. For families living in the UAE, Qatar, Oman, the UK, Europe or the USA, changing weather, travel and busy routines can make recurring illness especially worrying.",
+      internationalTerms: "",
+      introduction:
+        "Understanding the reasons behind frequent childhood illnesses is the first step towards supporting your child's overall wellbeing. Ayurveda considers digestion, nourishment, sleep and daily habits alongside individual needs, while a paediatrician remains essential for persistent fever or any warning signs.",
+      sections: [
+        {
+          heading: "Why do children get fever and infections frequently?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Children's immune systems are still developing. As they grow, they encounter different viruses and bacteria, particularly after starting nursery, school or other group activities.",
+            },
+            {
+              type: "subheading",
+              text: "1. Exposure to infections at school",
+            },
+            {
+              type: "paragraph",
+              text: "Children spend considerable time in close contact with one another. Respiratory infections can spread easily through coughing, sneezing and contaminated surfaces, so younger children may experience several colds each year.",
+            },
+            {
+              type: "subheading",
+              text: "2. Changes in weather and environment",
+            },
+            {
+              type: "paragraph",
+              text: "Moving between hot outdoor temperatures and air-conditioned indoor spaces can cause respiratory irritation for some children. However, fever is usually the body's response to an infection rather than a result of cold weather or air conditioning alone.",
+            },
+            {
+              type: "subheading",
+              text: "3. Nutrition and eating habits",
+            },
+            {
+              type: "paragraph",
+              text: "A balanced diet supports normal growth and immune function. Protein supports growth and tissue repair, while iron, zinc and vitamins A, C and D contribute to healthy development and immune function. Poor appetite or restricted diets may need attention from a healthcare professional.",
+            },
+            {
+              type: "subheading",
+              text: "4. Inadequate sleep and irregular routines",
+            },
+            {
+              type: "paragraph",
+              text: "Late bedtimes, excessive screen exposure and irregular schedules can interfere with healthy sleep habits. Consistent sleep, meal and activity routines support a child's everyday wellbeing.",
+            },
+          ],
+        },
+        {
+          heading: "Does frequent fever mean my child has low immunity?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Not necessarily. Frequent minor infections do not automatically indicate a weak immune system, particularly in children attending school or childcare. It matters whether the child recovers well between episodes, remains active and playful when healthy, grows appropriately and has generally mild rather than severe or persistent infections.",
+            },
+            {
+              type: "paragraph",
+              text: "Unusually frequent, severe or prolonged infections, poor growth or persistent poor appetite should be assessed by a paediatrician.",
+            },
+          ],
+        },
+        {
+          heading: "The Ayurvedic perspective on children's wellbeing",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurveda approaches health as a balance between digestion, nourishment, daily habits and overall wellbeing. It considers a child's age, constitution, appetite, food habits, sleep and environment rather than applying one fixed plan to every child.",
+            },
+            {
+              type: "subheading",
+              text: "Agni - healthy digestion",
+            },
+            {
+              type: "paragraph",
+              text: "Ayurveda gives importance to Agni, or digestive capacity. A child's appetite, digestion and bowel habits may offer useful context for an individualised wellness approach.",
+            },
+            {
+              type: "subheading",
+              text: "Ahara - appropriate nutrition",
+            },
+            {
+              type: "paragraph",
+              text: "Age-appropriate food with adequate variety supports growth and development. Traditional Ayurvedic dietary principles emphasise meals that suit the child's age, digestion and individual needs.",
+            },
+            {
+              type: "subheading",
+              text: "Nidra and Dinacharya - sleep and daily habits",
+            },
+            {
+              type: "paragraph",
+              text: "Adequate rest, consistent meal times, suitable physical activity, outdoor play and good hygiene help establish healthy foundations for growing children.",
+            },
+          ],
+        },
+        {
+          heading: "Simple daily habits that support children's health",
+          blocks: [
+            {
+              type: "orderedList",
+              items: [
+                "Offer balanced meals containing vegetables, fruits, pulses, grains and suitable protein sources according to the child's age.",
+                "Encourage regular water intake, especially during hot weather and physical activity.",
+                "Maintain a consistent sleep schedule and a calm bedtime routine with limited stimulating screen use.",
+                "Encourage age-appropriate outdoor play and physical activity.",
+                "Support good hygiene, regular handwashing, cough etiquette and up-to-date vaccinations.",
+                "Avoid unnecessary antibiotics, supplements or Ayurvedic preparations unless prescribed or recommended by an appropriate professional.",
+              ],
+            },
+          ],
+        },
+        {
+          heading: "How Aura Ayurveda supports children's wellness",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Dr. Lidiya Thomas, BAMS, offers individualised Ayurvedic consultations that consider food habits, digestion, sleep, daily routine and general wellbeing.",
+            },
+            {
+              type: "paragraph",
+              text: "Depending on the child's age and needs, a consultation may discuss balanced nutrition, healthy routines and traditional Ayurvedic guidance following assessment. It should not delay paediatric evaluation, replace prescribed treatment or involve unsupervised herbal preparations.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "Learn more about ",
+              linkText: "Ayurvedic consultations at Aura Ayurveda",
+              href: "/ayurveda/",
+              after: " or speak with Dr. Lidiya Thomas before planning your child's care.",
+            },
+          ],
+        },
+        {
+          heading: "When should parents consult a doctor for recurring fever?",
+          blocks: [
+            {
+              type: "unorderedList",
+              items: [
+                "Fever repeatedly returns without a clear explanation.",
+                "Fever persists or the child's condition is getting worse.",
+                "The child has poor appetite, weight loss or concerns about growth.",
+                "The child is unusually tired or does not return to their usual activity between illnesses.",
+                "Infections are repeated or unusually severe.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "A baby under three months with a temperature of 38°C or higher needs urgent medical assessment. Difficulty breathing, unusual drowsiness, confusion, a stiff neck, a rash that does not fade when pressed, significant dehydration or a seizure also require urgent attention.",
+            },
+          ],
+        },
+        {
+          heading: "Visiting Kerala from abroad?",
+          boxed: true,
+          blocks: [{ type: "visitingInfo" }],
+        },
+        {
+          heading: "Talk to us",
+          afterArticle: true,
+          blocks: [
+            {
+              type: "contactCta",
+              text: "Would you like guidance on your child's daily wellness routine? Speak with Dr. Lidiya Thomas at Aura Ayurveda, Manjadi, Thiruvalla, Kerala.",
+              whatsappMessage:
+                "Hello, I would like to ask for guidance about an Ayurvedic consultation for my child's general wellbeing at Aura Ayurveda in Thiruvalla.",
+              whatsappLabel: "Ask about children's wellness",
+            },
+          ],
+        },
+      ],
+    },
+    faq: [
+      {
+        question: "Is it normal for children to get fever frequently?",
+        answer:
+          "Children attending school or childcare may experience several infections in a year. Repeated fever should be assessed in the context of the child's age, symptoms, recovery, nutrition and overall growth.",
+      },
+      {
+        question: "Does frequent fever always mean low immunity?",
+        answer:
+          "No. Frequent minor viral infections can occur in otherwise healthy children. Severe, unusual or prolonged infections may require further paediatric assessment.",
+      },
+      {
+        question: "Can Ayurveda support children's immunity?",
+        answer:
+          "Ayurveda emphasises appropriate nutrition, digestion, sleep and daily routines as foundations of wellbeing. An Ayurvedic practitioner can provide age-appropriate guidance after individual assessment.",
+      },
+      {
+        question: "What foods support children's overall health?",
+        answer:
+          "A varied diet containing fruits, vegetables, pulses, whole grains and suitable protein sources provides important nutrients for growth and development.",
+      },
+      {
+        question: "Should I give my child Ayurvedic medicine to prevent fever?",
+        answer:
+          "Do not give herbal preparations or medicines to children without a qualified practitioner's assessment. The child's age, health, medicines and warning signs must be considered.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/ayurveda/",
+        label: "Learn about an Ayurvedic consultation",
+      },
+      {
+        href: "/doctor/",
+        label: "Meet Dr. Lidiya Thomas",
+      },
+      {
+        href: "/blog/safe-weight-loss-ayurvedic-diet-kerala/",
+        label: "Healthy nutrition and lifestyle guidance",
+      },
+      {
+        href: "/contact/",
+        label: "Contact Aura Ayurveda",
+      },
+    ],
+    relatedTreatments: [],
+  },
 ];

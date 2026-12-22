@@ -31,6 +31,147 @@ type PostOverlay = {
 const englishConsultationMl = "കൺസൾട്ടേഷൻ ഇംഗ്ലീഷിലും ലഭ്യമാണ്.";
 
 const overlays: Record<string, PostOverlay> = {
+  "pcos-indian-women-living-abroad": {
+    title:
+      "വിദേശത്ത് ജീവിക്കുന്ന ഇന്ത്യൻ സ്ത്രീകളിലെ PCOS/PCOD: ലക്ഷണങ്ങൾ, ജീവിതശൈലി, ആയുർവേദ കാഴ്ചപ്പാട്",
+    metaTitle: "വേർഷ്യാ ലോകത്ത് Indian Women-ലെ PCOS/PCOD | Aura Ayurveda",
+    description:
+      "PCOS/PCOD ലക്ഷണങ്ങളും ജീവിതശൈലി നിയന്ത്രണവും സ്ത്രീകളുടെ ക്ഷേമത്തിന്റെ ആയുർവേദ സമീപനവും അറിയാം. കേരളത്തിലെ Aura Ayurveda-യിൽ വ്യക്തിഗത പരിചരണം.",
+    heroAlt: "ആരോഗ്യകരമായ ജീവിതശൈലിയും സ്ത്രീകളുടെ ക്ഷേമവും അന്വേഷിക്കുന്ന ഇന്ത്യൻ സ്ത്രീ",
+    hook:
+      "പോളിസിസ്റ്റിക് ഓവറിൻ സindrome (PCOS) പ്രജനനവയസ്സിലുള്ള സ്ത്രീകളെ ബാധിക്കുന്ന സാധാരണ ഹോർമോണൽ, മെറ്റബോളിക് അവസ്ഥയാണ്. ഇത് ആർത്തവചക്രം, ചർമ്മം, തലമുടി, ഭാരം, ഗർഭധാരണ സാധ്യത, മൊത്തത്തിലുള്ള ക്ഷേമം എന്നിവയെ ബാധിക്കാം. PCOD എന്ന പദവും സാധാരണയായി ഉപയോഗിക്കപ്പെടുന്നു; അതിന്റെ അർത്ഥവും അന്തർലീനമായ രോഗനിർണയവും ആരോഗ്യസേവന വിദഗ്ധനോട് സ്ഥിരീകരിക്കേണ്ടതും പ്രധാനമാണ്.",
+    introduction:
+      "USA, UK, Canada, UAE എന്നിവിടങ്ങളിൽ ജീവിക്കുന്ന ഇന്ത്യൻ സ്ത്രീകൾക്ക് PCOS കൈകാര്യം ചെയ്യുമ്പോൾ ആരോഗ്യകരമായ ദിനചര്യ നിലനിർത്തുന്നത് ചിലപ്പോൾ ബുദ്ധിമുട്ടായിരിക്കും. ഭക്ഷണശൈലിയിലെ മാറ്റം, സമ്മർദ്ദം, ഉറക്കരീതി, ചടുലമായ ജോലിക്കാലക്രമം, കുറഞ്ഞ ശാരീരിക പ്രവർത്തനം എന്നിവ ആരോഗ്യം ബാധിക്കാം. ആയുർവേദം ദഹനം, പോഷണം, ദിനചര്യ, വ്യക്തിപരമായ പ്രകൃതി എന്നിവയിൽ ശ്രദ്ധകൊണ്ട് സ്ത്രീകളുടെ ക്ഷേമത്തെ holistic ആയി കാണുന്നു.",
+    sections: [
+      {
+        heading: "PCOS എന്താണ്, PCOD എങ്ങനെ ഉപയോഗിക്കുന്നു?",
+        blocks: [
+          { text: "PCOS എന്നത് പോളിസിസ്റ്റിക് ഓവറിൻ സindrome ആണ്; ഇത് ക്രമരഹിതമായ അണ്ഡോത്സർഗത്തോടും ചില സ്ത്രീകളിൽ ആൻഡ്രജൻ അളവ് കൂടലോടും ബന്ധപ്പെട്ട ഹോർമോണൽ അവസ്ഥയാണ്." },
+          { text: "PCOD ഇന്ത്യയും മറ്റ് പ്രദേശങ്ങളും ഉപയോഗിക്കുന്ന പഴയ അല്ലെങ്കിൽ പൊതുവായ പദമാണ്. ഇത് PCOS-ന്റെ standard medical name അല്ല. ചിലപ്പോഴൊ Ultrasound-ൽ കാണുന്ന പോളിസിസ്റ്റിക് ovarian appearance-നെയും ചിലപ്പോൾ PCOS ലക്ഷണങ്ങളെയും സൂചിപ്പിക്കാം. Ultrasound മാത്രം PCOS സ്ഥിരീകരിക്കില്ല." },
+          { text: "ആൻഡ്രജൻ സ്ത്രീകളും പുരുഷന്മാരും സ്വാഭാവികമായി ഉണ്ടാക്കുന്ന ഹോർമോണുകളാണ്. ഉയർന്ന അളവ് മുകൽക്കൊള്ള, മുഖമുടി വളർച്ച, തലമുടി पतളത് എന്നിവയ്ക്ക് കാരണമാകാം." },
+          { text: "ചില സ്ത്രീകളിൽ ഇൻസുലിൻ resistance-മ് PCOS-ലേക്ക് ബന്ധപ്പെട്ടിരിക്കുന്നു; ഇത് രക്തസസ്യങ്ങൾ സ്വീകാര്യമാക്കുന്നതിലും metabolic health-ൽ ബാധിക്കാം." },
+          { text: "പേരുണ്ടെങ്കിലും എല്ലാ PCOS ഉള്ള സ്ത്രീകൾക്കും ovarian cysts ഉണ്ടാകണമില്ല. ആർത്തവക്രമം, ലക്ഷണങ്ങൾ, ഹോർമോണൽ പരിശോധനകൾ, ആവശ്യാനുസരണം Ultrasound എന്നിവ പരിഗണിച്ചാണ് രോഗനിർണയം." },
+          { text: "World Health Organization അനുസരിച്ച് പ്രജനനവയസ്സിലുള്ള സ്ത്രീകളിൽ ഏകദേശം 10–13% പേർക്ക് PCOS ഉണ്ടാകാം." },
+        ],
+      },
+      {
+        heading: "PCOS-ന്റെ സാധാരണ ലക്ഷണങ്ങൾ",
+        blocks: [
+          { text: "PCOS സ്ത്രീകളിൽ വ്യത്യസ്ത രീതികളിൽ проявിക്കുന്നു. ലക്ഷണങ്ങൾ മനസ്സിലാക്കുന്നത് ഉചിതമായ പരിചരണം തിരഞ്ഞെടുക്കാൻ സഹായിക്കും." },
+          { text: "1. ക്രമരഹിതമായ ആർത്തവചക്രം" },
+          { text: "ആർത്തവം ക്രമരഹിതമോ അപൂർവമോ ബഹുദൂര കാലത്തേക്ക് നിലച്ചു പോകാമോ. അണ്ഡോത്സർഗം regular ആയി സംഭവിക്കാത്തപ്പോൾ ഇത് കാണാം." },
+          { text: "2. മുടിഝാരൽ, ചുരുങ്ങൽ" },
+          { text: "ഹോർമോണൽ മാറ്റങ്ങൾ female-pattern hair thinning-ലേക്ക് കാരണമാകാം. മുടി മാറൽ ആത്മവിശ്വാസത്തെയും эмоцион welzijnത്തെയും ബാധിക്കും. പോഷകക്കുറവും തൈറോയ്ഡ് പ്രശ്നങ്ങളും മുടിഝാർലിന് കാരണം ആകാം." },
+          { text: "3. പൂർവവും എണ്ണയുള്ള ചർമ്മവും" },
+          { text: "ചില സ്ത്രീകൾക്ക് persistent acne, എണ്ണയുള്ള ചർമ്മം, മുഖത്തിന്റെ താഴികട്ട, താടിക്കെട്ട് ഭാഗങ്ങളിൽ breakout എന്നിവ കാണാം." },
+          { text: "4. ഭാരമാറ്റങ്ങൾ" },
+          { text: "ചില സ്ത്രീകൾക്ക് ഭാരകൂടലോ ഭാരനിയന്ത്രണ ബുദ്ധിമുട്ടോ ഉണ്ടാകാം. ഇൻസുലിൻ resistance metabolic ഘടകങ്ങൾ കാരണമാകാം; എങ്കിലും overweight അല്ലാത്ത സ്ത്രീകളിലും PCOS ഉണ്ടായിരിക്കും." },
+          { text: "5. ഗർഭധാരണ ബുദ്ധിമുട്ട്" },
+          { text: "അണ്ഡോത്സർഗം ക്രമരഹിതമായാൽ ഗർഭധാരണ സാധ്യത കുറയാം. പല PCOS ഉള്ള സ്ത്രീകൾക്കും ഉചിതമായ പരിചരണത്തോടെ ഗർഭധാരണ സാധ്യമാണ്." },
+        ],
+      },
+      {
+        heading: "വിദേശത്ത് PCOS കൈകാര്യം ചെയ്യുന്നത് എന്തുകൊണ്ട് ബുദ്ധിമുട്ടാകാം",
+        blocks: [
+          { text: "പരിചിത ഭക്ഷണശീലങ്ങൾ മാറുന്നത്" },
+          { text: "വീട്ടിൽ പാകം ചെയ്ത familiar meals-ൽ നിന്ന് മാറുന്നത് ഭക്ഷണശീലങ്ങൾ മാറ്റാം. takeaway meals, processed foods, ക്രമരഹിതമായ ഭക്ഷണസമയങ്ങൾ balanced nutrition നിലനിർത്തുന്നത് ബുദ്ധിമുട്ടാക്കാം." },
+          { text: "ഇരുന്നും ജോലി ചെയ്യുന്ന ദിനചര്യ" },
+          { text: "നീണ്ട ജോലിസമയങ്ങളും desk-based jobs-ഉം ദിനസരിയിലുള്ള physical activity കുറയ്ക്കാം. regular movement, walking, strength exercise metabolic health-നെ പിന്തുണയ്ക്കാം." },
+          { text: "സമ്മർദ്ദവും ഉറക്കവിരുദ്ധവും" },
+          { text: "ജോലി, കുടുംബ ذمہവാരികൾ, changing schedules ഉറക്കത്തെയും മൊത്തത്തിലുള്ള ക്ഷേമത്തെയും ബാധിക്കും." },
+          { text: "Healthcare continuity നിലനിർത്തൽ" },
+          { text: "വിദേശത്ത് ജീവിക്കുന്ന സ്ത്രീകൾക്ക് regular healthcare appointments നിലനിർത്താൻ ബുദ്ധിമുട്ടാകാം. ആർത്തവക്രമം, ലക്ഷണങ്ങൾ, പരിശോധനകൾ, മരുന്നുകൾ എന്നിവയുടെ record കൺസൾട്ടേഷൻ സഹായിക്കും." },
+        ],
+      },
+      {
+        heading: "ആയുർവേദ കാഴ്ചപ്പാടിലൂടെ PCOS",
+        blocks: [
+          { text: "ആയുർവേദം സ്ത്രീകളുടെ ആരോഗ്യത്തെ ശരീരം, മനസ്, ദഹനം, പോഷണം, ദിനചര്യ എന്നിവയുടെ പരസ്പര ബന്ധമായി കാണുന്നു." },
+          { text: "എല്ലാ സ്ത്രീക്കും ഒരേ treatment plan പറയാതെ, വ്യക്തിപരമായ constitutionയും health patternsഉം പരിഗണിക്കുന്നു. വата, പിത്ത, കഫ എന്നിവ പ്രധാനമാണ്." },
+          { text: "വാതം" },
+          { text: "വാതം ചലനത്തെയും ശാരീരിക പ്രവർത്തനങ്ങളും নিয়മജവർക്കളെയും നിയന്ത്രിക്കുന്നു. natural physiological rhythms-ന് സമതുലിതമായ വാതം important ആണ്." },
+          { text: "പിത്തം" },
+          { text: "പിത്തം transformation, metabolic processes-നോട് ബന്ധപ്പെട്ടിരിക്കുന്നു. ദഹനവും metabolismഉം വിശദീകരിക്കാൻ പരമ്പരാഗത ആയി പ്രധാനമാണ്." },
+          { text: "കഫം" },
+          { text: "കഫം structure, stability, nourishment-നോട് ബന്ധപ്പെട്ടിരിക്കുന്നു. individual health patterns വിലയിരുത്തുമ്പോൾ practitioner ഇത് പരിഗണിക്കുന്നു." },
+          { text: "വ്യക്തിഗത ലക്ഷണങ്ങൾ, ആരോഗ്യചരിത്രം, ദഹനം, lifestyle, constitution എന്നിവയോടൊപ്പം ഈ principles ആയുർവേദ assessment ചെയ്യുന്നു." },
+        ],
+      },
+      {
+        heading: "സ്ത്രീകളുടെ ക്ഷേമത്തിന് ആയുർവേദ പരിചരണം",
+        blocks: [
+          { text: "ആയുർവേദം ആരോഗ്യകരമായ ദിനചര്യയും മൊത്തത്തിലുള്ള ക്ഷേമവും നിലനിർത്തുന്നതിന് പ്രധാന്യം നൽകുന്നു." },
+          { items: ["വ്യക്തിഗത ഭക്ഷണ നിർദ്ദേശങ്ങൾ", "വ്യക്തിപരമായ constitution അനുസരിച്ച ദിനചര്യ", "ദഹനശേഷിയും പോഷണശീലങ്ങളും", "ഉചിതമായ traditional Ayurvedic therapies", "വിശ്രമവും stress management", "ഉറക്കവും physical activity routines"] },
+          { text: "Aura Ayurveda-യിൽ ഓരോ സ്ത്രീയുടെയും ആശങ്ക മനസ്സിലാക്കി individually appropriate approach recommend ചെയ്യാൻ ശ്രമിക്കുന്നു." },
+          { text: "PCOS ഉള്ള സ്ത്രീകൾക്ക് gynaecological, metabolic health assessments സ്ഥിരമായി തുടരണം. ആയുർവേദപരിചരണം overall healthcare plan-ന്റെ ഭാഗമായി നിലനിർത്തുക." },
+          { before: "കൂടുതൽ അറിയാൻ ", linkText: "വ്യക്തിഗത ആയുർവേദ കൺസൾട്ടേഷൻ", after: " കാണുക അല്ലെങ്കിൽ ഡോക്ടർ പ്രൊഫൈൽ പരിശോധിക്കുക." },
+        ],
+      },
+      {
+        heading: "PCOS ഉള്ള സ്ത്രീകൾക്ക് സഹായകമായ ജീവിതശീലങ്ങൾ",
+        blocks: [
+          { text: "1. സന്തുലിത ഭക്ഷണശീലങ്ങൾ" },
+          { text: "വിദേശത്ത് ജീവിക്കുമ്പോഴും traditional Indian foods balanced diet-ൽ ഉൾപ്പെടുത്താം. പച്ചക്കറികൾ, നാരുകൾ, മുഴുധാന്യങ്ങൾ, protein-rich pulses/eggs/fish എന്നിവ ഉൾപ്പെടുത്തുകയും processed foods sugary drinks കുറയ്ക്കുകയും ചെയ്യുക." },
+          { text: "രീതികൾ einstakാർത്ഥമായിരിക്കണം. പ്രമേഹം പോലുള്ള conditions ഉണ്ടെങ്കിൽ diet change clinician-നോട് discuss ചെയ്യുക." },
+          { text: "2. regular physical activity" },
+          { text: "നടത്തം, strength training, yoga, আনন্দകരമായ activities metabolic health-നെ പിന്തുണയ്ക്കാം. extreme exercise-നേക്കാൾ consistency important ആണ്." },
+          { text: "3. ഉറക്കത്തിന് മുൻഗണന" },
+          { text: "consistent sleep/wake time, bedtime screen exposure കുറയ്ക്കൽ, comfortable sleeping environment physical, emotional wellbeing പിന്തുണയ്ക്കും." },
+          { text: "4. വിശ്രമത്തിന് സമയം" },
+          { text: "gentle breathing, meditation, outdoor time, family/social connections stress management-നു സഹായിക്കും." },
+        ],
+      },
+      {
+        heading: "Aura Ayurveda-യിലെ വ്യക്തിഗത സ്ത്രീകളുടെ ക്ഷേമപരിചരണം",
+        blocks: [
+          { text: "കേരളത്തിലെ തിരുവല്ല, മഞ്ഞാടി, Aura Ayurveda-യിൽ ഓരോ സ്ത്രീയുടെയും health journey വ്യത്യസ്തമാണ്." },
+          { text: "ഡോ. ലിഡിയ തോമസ്, BAMS, ആരോഗ്യചരിത്രം, lifestyle, dietary habits, personal concerns പരിഗണിച്ച individualised Ayurvedic perspective നൽകുന്നു." },
+          { items: ["വ്യക്തിഗത ആയുർവേദ wellness കൺസൾട്ടേഷൻ", "ഭക്ഷണ, ദിനചര്യ മാർഗ്ഗനിർദ്ദേശം", "ഉചിതമായ traditional therapies", "ദീർഘകാല ക്ഷേമത്തിനുള്ള lifestyle recommendations", "ആരോഗ്യകരമായ ദിനചര്യയ്ക്കുള്ള guidance"] },
+          { text: "വിദേശത്ത് ജീവിക്കുന്ന ഇന്ത്യൻ സ്ത്രീകൾക്ക് കേരളത്തിലെ സന്ദർശനം traditional healthcare practices reconnect ചെയ്യാനുള്ള opportunity ആകാം." },
+          { before: "പരിസരവിവരണം ലഭിക്കാൻ ", linkText: "ഡോ. ലിഡിയ തോമസിന്റെ പ്രൊഫൈൽ", after: " കാണുകയും appointment arrangements enquires ചെയ്യുകയും ചെയ്യുക." },
+        ],
+      },
+      {
+        heading: "എപ്പോൾ medical assessment തേടണം",
+        blocks: [
+          { text: "തുടർച്ചയായ അല്ലെങ്കിൽ significativa symptoms evaluate ചെയ്യണം. ആർത്തവം persistent irregular/absent, unexplained hair thinning, persistent acne, excessive facial hair, ഗർഭധാരണ ബുദ്ധിമുട്ട്, unexplained weight changes, blood sugar symptoms എന്നിവ ഉണ്ടെങ്കിൽ healthcare professional കാണുക." },
+          { text: "PCOS diagnosed സ്ത്രീകൾക്ക് blood glucose, cholesterol, blood pressure periodic assessment benefit ചെയ്യാം. gynaecologist അല്ലെങ്കിൽ treating healthcare professional-നോട് التواصل നിലനിർത്തുക." },
+        ],
+      },
+      {
+        heading: "മെഡിക്കൽ റഫറൻസുകൾ",
+        blocks: [
+          { before: "WHO overview: ", linkText: "Polycystic ovary syndrome", after: "." },
+          { before: "International evidence and recommendations: ", linkText: "International Evidence-based Guideline for PCOS", after: "." },
+        ],
+      },
+      {
+        heading: "സ്ത്രീകളുടെ ക്ഷേമത്തെക്കുറിച്ച് ചോദിക്കാനുണ്ടോ?",
+        blocks: [
+          { text: "സ്ത്രീകളുടെ ക്ഷേമവും ആയുർവേദവും സംബന്ധിച്ച ചോദ്യങ്ങൾക്ക് തിരുവല്ലയിലെ Aura Ayurveda-യുമായി ബന്ധപ്പെടുക.", whatsappLabel: "വാട്സ്ആപ്പിൽ ചോദിക്കുക" },
+        ],
+      },
+      {
+        heading: "അന്തിമthoughts",
+        blocks: [
+          { text: "PCOS ശ്രദ്ധയും understandingഉം consistent careഉം ആവശ്യമായ condition ആണ്. ഓരോ സ്ത്രീയുടെയും experience വ്യത്യസ്തമാണ്." },
+          { text: "ആയുർവേദം individual healthcare tradition ആണ്. Aura Ayurveda-യിൽ നിങ്ങളുടെ health മനസ്സിലാക്കി appropriate wellbeing approaches explore ചെയ്യാൻ welcome ചെയ്യുന്നു." },
+        ],
+      },
+    ],
+    faq: [
+      { question: "PCOD-യും PCOS-യും ഒന്നാണോ?", answer: "PCOD commonly used term ആണ്, പക്ഷേ standard medical name PCOS അല്ല. ultrasound cyst appearance അല്ലെങ്കിൽ PCOS symptoms സൂചിപ്പിക്കാം. Ultrasound മാത്രം diagnosis confirm ചെയ്യില്ല." },
+      { question: "PCOS-ന്റെ സാധാരണ ലക്ഷണങ്ങൾ എന്തൊക്കെ?", answer: "ഇയക്കമില്ലാത്ത ആർത്തവം, acne, excess facial/body hair, scalp hair thinning, ഭാരമാറ്റങ്ങൾ, conception ബുദ്ധിമുട്ട് എന്നിവ സാധാരണമാം." },
+      { question: "overweight അല്ലാത്ത സ്ത്രീകളിലും PCOS ആകാമോ?", answer: "അതെ. വിവിധ ശരീരഭാരമുള്ള സ്ത്രീകളിലും PCOS ഉണ്ടാകാം." },
+      { question: "PCOS മുടിഝാരലിന് കാരണമാകുമോ?", answer: "PCOS-നോടു ബന്ധപ്പെട്ട ഹോർമോണൽ മാറ്റങ്ങൾ female-pattern hair thinning കാരണമാകാം. ലക്ഷണങ്ങൾക്ക് individual assessment വേണ്ടിവരും." },
+      { question: "PCOS-ക്ക് lifestyle changes സഹായിക്കുമോ?", answer: "Balanced nutrition, regular activity, healthy sleep, sustainable routines overall health support ചെയ്യും." },
+      { question: "ആയുർവേദം PCOS-ക്ക് എങ്ങനെ സഹായിക്കും?", answer: "ആയുർവേദം constitution, digestion, diet, routine, wellbeing പരിഗണിച്ച് individual approach നൽകുന്നു." },
+      { question: "PCOS ഉള്ള സ്ത്രീകൾക്ക് ഗർഭധാരണ കഴിയും?", answer: "അതെ. പലരും natural അല്ലെങ്കിൽ medical assistance-നൊപ്പം conceive ചെയ്യാം." },
+      { question: "USA-യിൽ living ആണെങ്കിൽ Aura Ayurveda-യുമായി ബന്ധപ്പെടാമോ?", answer: "തിരുവല്ലയിലെ Aura Ayurveda-യുമായി available services, consultation arrangements enquire ചെയ്യാം." },
+      { question: "എല്ലാ PCOS സ്ത്രീക്കും ovarian cysts ഉണ്ടാകുമോ?", answer: "ഇല്ല. menstrual, hormonal, clinical findings ആയാണ് diagnosis." },
+    ],
+    relatedLabels: ["ആയുർവേദ കൺസൾട്ടേഷനെക്കുറിച്ച് അറിയുക", "ഡോ. ലിഡിയ തോമസിനെ പരിചയപ്പെടുക", "Aura Ayurveda ബ്ലോഗ് കാണുക", "Aura Ayurveda-യുമായി ബന്ധപ്പെടുക"],
+  },
   "udvarthanam-weight-management-thiruvalla": {
     title: "ഉദ്വർത്തനം: ഭാര നിയന്ത്രണത്തിനുള്ള ആയുർവേദ സമീപനം",
     metaTitle: "തിരുവല്ലയിൽ ഭാര നിയന്ത്രണത്തിനുള്ള ഉദ്വർത്തനം | Aura Ayurveda",
@@ -1080,6 +1221,135 @@ const overlays: Record<string, PostOverlay> = {
       "ഭക്ഷണം തന്നെ ഔഷധം: ആയുർവേദത്തിലെ ഭക്ഷണരീതി",
       "ആയുർവേദ കൺസൾട്ടേഷനെക്കുറിച്ച് അറിയാം",
       "ക്ലിനിക് ഡോക്ടറെ പരിചയപ്പെടുക",
+      "Aura Ayurveda-യുമായി ബന്ധപ്പെടുക",
+    ],
+  },
+  "why-does-my-child-keep-getting-fever": {
+    title:
+      "എന്തുകൊണ്ട് എന്റെ കുട്ടിക്ക് വീണ്ടും പനിയാകുന്നു? ആവർത്തിക്കുന്ന инфекേഷനുകളും കുട്ടികളുടെ ക്ഷേമവും",
+    metaTitle:
+      "കുട്ടികൾക്ക് വീണ്ടും പനിയാകുന്നത് എന്തുകൊണ്ട്? | Aura Ayurveda",
+    description:
+      "കുട്ടികളിൽ പനി, ജലദോഷം, инфекേഷൻ ആവർത്തിക്കുന്നതിനുള്ള സാധാരണ കാരണങ്ങളും പോഷണം, ഉറക്കം, ദിനചര്യ, ആയുർവേദ സമീപനവും മനസ്സിലാക്കുക.",
+    heroAlt: "വീട്ടിൽ പനിയുള്ള കുട്ടിയെ മാതാവ് പരിചരിക്കുന്ന сцена",
+    hook:
+      "ഓരോ മാതാപിതാക്കളും അവരുടെ കുട്ടി സജീവനും സന്തോഷമുള്ളവനുമായി ആരോഗ്യയുക്തനുമായി കാണാനാഗ്രഹിക്കുന്നു. ഒരു മാസം പനി, അടുത്ത മാസം ജലദോഷം അല്ലെങ്കിൽ ചുമ, പിന്നെ വീണ്ടും സ്കൂളിൽ നിന്ന് ഒഴിവ്. UAE, Qatar, Oman, UK, Europe, USA എന്നിവിടങ്ങളിൽ ഉള്ള കുടുംബങ്ങൾക്ക് changing weather, travel, ജോലി, school routines recurring illness worry ആക്കാം.",
+    introduction:
+      "കുട്ടികളുടെ ആവർത്തിക്കുന്ന illnesses-ന്റെ കാരണങ്ങൾ മനസ്സിലാക്കുന്നത് അവരുടെ മൊത്തത്തിലുള്ള ക്ഷേമം പിന്തുണയ്ക്കാനുള്ള ആദ്യപടി ആണ്. ദഹനം, nourishment, sleep, healthy habits individual needs-നൊപ്പം പരിഗണിക്കുന്നത് ആയുർവേദമാണ്. persistent fever അല്ലെങ്കിൽ warning signs ഉണ്ടെങ്കിൽ paediatrician essential ആണ്.",
+    sections: [
+      {
+        heading: "കുട്ടികൾക്ക് എത്ര häufiger fever, infection?",
+        blocks: [
+          { text: "കുട്ടികളുടെ immune system ഇപ്പോഴും developing stage-ൽ ആണ്. nursery, school, group activities തുടങ്ങിയ environments-ൽ വ്യത്യസ്ത viruses, bacteria encounter ചെയ്യും." },
+          { text: "1. സ്കൂളിലെ инфекേഷൻ exposure" },
+          { text: "കുട്ടികൾ друг друг close contact-ൽ considerable time spend ചെയ്യും. cough, sneeze, contaminated surfaces വഴി respiratory infections easy spread ചെയ്യും." },
+          { text: "2. weather, environment മാറ്റം" },
+          { text: "hot outdoor temperatures, air-conditioned indoor spaces മാറുന്നത് ചില കുട്ടികൾക്ക് respiratory irritation ഉണ്ടാക്കാം. fever body infection response ആണ്, cold weather മാത്രം കാരണമല്ല." },
+          { text: "3. പോഷണവും eating habits" },
+          { text: "balanced diet growth, immune function support ചെയ്യും. protein growth/tissue repair; iron, zinc, vitamins A/C/D development supportive ആണ്. poor appetite അല്ലെങ്കിൽ restricted diet attention ആവശ്യമാണ്." },
+          { text: "4. insufficient sleep, irregular routine" },
+          { text: "late bedtime, excessive screen exposure, irregular schedule healthy sleep habits disturb ചെയ്യും." },
+        ],
+      },
+      {
+        heading: "ആവർത്തിക്കുന്ന പനി low immunity സൂചിപ്പിക്കുന്നുണ്ടോ?",
+        blocks: [
+          { text: "അവശ്യമായില്ല. frequent minor infections weak immune system എന്ന് സ്വയം സ്ഥിരീകരിക്കുന്നില്ല. episodesക്കിടയിൽ child recovers, healthy time active/playful, normal growth, infections generally mild എന്നിവ important ആണ്." },
+          { text: "അസാധാരണ frequent/severe/prolonged infections, poor growth, persistent poor appetite paediatrician evaluate ചെയ്യണം." },
+        ],
+      },
+      {
+        heading: "കുട്ടികളുടെ ക്ഷേമത്തിന്റെ ആയുർവേദ കാഴ്ചപ്പാട്",
+        blocks: [
+          { text: "ആയുർവേദം digestion, nourishment, habits, overall wellbeing എന്നിവയുടെ balance ആയി health കാണുന്നു." },
+          { text: "അഗ്നി - healthy digestion" },
+          { text: "അഗ്നി അല്ലെങ്കിൽ digestive capacity important ആണ്. appetite, digestion, bowel habits individual approach context നൽകും." },
+          { text: "ആഹാരം - appropriate nutrition" },
+          { text: "age-appropriate varied food growth/development support ചെയ്യും." },
+          { text: "നിദ്ര, ദിനചര്യ - sleep, daily habits" },
+          { text: "adequate rest, consistent meal times, suitable activity, outdoor play, good hygiene healthy foundations establish ചെയ്യും." },
+        ],
+      },
+      {
+        heading: "കുട്ടികളുടെ ആരോഗ്യത്തിന് simple daily habits",
+        blocks: [
+          {
+            items: [
+              "പ്രായത്തിന് അനുയോജ്യമായ vegetables, fruits, pulses, grains, suitable protein sources balanced meal ആയി നൽകുക.",
+              "ചൂടുകാലത്തും physical activity സമയവും regular water intake encourage ചെയ്യുക.",
+              "consistent sleep schedule, calm bedtime routine, limit stimulating screen use.",
+              "age-appropriate outdoor play, physical activity encourage ചെയ്യുക.",
+              "handwashing, cough etiquette, up-to-date vaccinations എന്നിവ support ചെയ്യുക.",
+              "professional recommend/prescribe ചെയ്യാതെ antibiotics, supplements, Ayurvedic preparations unnecessary ആയി നൽകരുത്.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "കുട്ടികളുടെ ക്ഷേമത്തിന് Aura Ayurveda",
+        blocks: [
+          { text: "ഡോ. ലിഡിയ തോമസ്, BAMS, food habits, digestion, sleep, routine, general wellbeing considering individual consultation നൽകുന്നു." },
+          { text: "കുട്ടിയുടെ age, needs അനുസരിച്ച് balanced nutrition, healthy routines, traditional guidance discuss ചെയ്യാം. ഇത് paediatric evaluation delay, prescribed treatment replace, unsupervised herbs involve ചെയ്യരുത്." },
+          { before: "കൂടുതൽ അറിയാൻ ", linkText: "ആയുർവേദ കൺസൾട്ടേഷനുകൾ", after: " കാണുകയോ ഡോക്ടറുമായി ചോദിക്കുകയോ ചെയ്യുക." },
+        ],
+      },
+      {
+        heading: "പുനരാവർത്തിക്കുന്ന പനിയിൽ എപ്പോൾ ഡോക്ടറെ കാണണം?",
+        blocks: [
+          {
+            items: [
+              "clear explanation ഇല്ലാതെ പനി repeatedly returns.",
+              "പനി persists അല്ലെങ്കിൽ child worsening.",
+              "poor appetite, weight loss, growth concerns.",
+              "child unusually tired അല്ലെങ്കിൽ illnessesക്കിടയിൽ usual activity return ചെയ്യാത്തത്.",
+              "infections repeated അല്ലെങ്കിൽ unusually severe.",
+            ],
+          },
+          { text: "മൂന്ന് മാസത്തിനകം baby-യ്ക്ക് 38°C അല്ലെങ്കിൽ higher temperature urgent medical assessment ആവശ്യമാണ്. difficulty breathing, unusual drowsiness, confusion, stiff neck, fading ഇല്ലാത്ത rash, severe dehydration, seizure എന്നിവ urgent attention ആവശ്യമാണ്." },
+        ],
+      },
+      {
+        heading: "വിദേശത്തുനിന്ന് കേരളം സന്ദർശിക്കുകയാണോ?",
+        blocks: [{ text: "കേരളത്തിലെ തിരുവല്ല, മഞ്ഞാടിയിൽ നിങ്ങളുടെ സന്ദർശന സമയത്ത് കൺസൾട്ടേഷൻ ചോദിക്കാം." }],
+      },
+      {
+        heading: "ഞങ്ങളോട് സംസാരിക്കുക",
+        blocks: [
+          { text: "കുട്ടിയുടെ daily wellness routine guidance ഉണ്ടോ? തിരുവല്ല, മഞ്ഞാടിയിലെ Aura Ayurveda-യിൽ Dr. Lidiya Thomas-നോട് സംസാരിക്കുക.", whatsappLabel: "കുട്ടികളുടെ ക്ഷേമം ചോദിക്കുക" },
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "കുട്ടികൾക്ക് recurring fever സാധാരണമാണോ?",
+        answer:
+          "school/childcare attending children ഒരു വർഷം several infections experience ചെയ്യാം. age, symptoms, recovery, nutrition, growth എന്നിവ context-ൽ evaluate ചെയ്യണം.",
+      },
+      {
+        question: "frequent fever low immunity ആണോ?",
+        answer:
+          "എപ്പോഴും അല്ല. healthy children-കുമ minor viral infections frequent ആകാം. severe/unusual/prolonged infections paediatric assessment ആവശ്യമാണ്.",
+      },
+      {
+        question: "ആയുർവേദം children's immunity support ചെയ്യുമോ?",
+        answer:
+          "നല്ല nutrition, digestion, sleep, routines wellbeing foundation ആണ്. individual assessment ശേഷം practitioner guidance നൽകും.",
+      },
+      {
+        question: "കുട്ടികളുടെ health-ന് നല്ല foods ഏവ?",
+        answer:
+          "fruits, vegetables, pulses, whole grains, suitable protein sources growth/development nutrients നൽകും.",
+      },
+      {
+        question: "പനി തടയാൻ Ayurvedic medicine നൽകണോ?",
+        answer:
+          "qualified practitioner assessment ഇല്ലാതെ herbal preparations/medicines കുട്ടികൾക്ക് നൽകരുത്.",
+      },
+    ],
+    relatedLabels: [
+      "ആയുർവേദ കൺസൾട്ടേഷനെക്കുറിച്ച് അറിയുക",
+      "ഡോ. ലിഡിയ തോമസിനെ പരിചയപ്പെടുക",
+      "സ്നേഹകരമായ nutrition, lifestyle guidance",
       "Aura Ayurveda-യുമായി ബന്ധപ്പെടുക",
     ],
   },
