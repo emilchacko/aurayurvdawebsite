@@ -63,12 +63,20 @@ export function LocationMapCards() {
                   Directions to {location.name}
                 </a>
                 {location.name === siteConfig.sisterConcern.name ? (
-                  <Link
-                    href="/ayurarogyam/"
-                    className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#214d3a] px-5 text-sm font-semibold text-[#214d3a]"
-                  >
-                    About Ayurarogyam
-                  </Link>
+                  <>
+                    <Link
+                      href="/ayurarogyam/"
+                      className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#214d3a] px-5 text-sm font-semibold text-[#214d3a]"
+                    >
+                      About Ayurarogyam
+                    </Link>
+                    <Link
+                      href="/ayurarogyam/reviews/"
+                      className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#214d3a] px-5 text-sm font-semibold text-[#214d3a]"
+                    >
+                      Ayurarogyam reviews
+                    </Link>
+                  </>
                 ) : null}
                 <a
                   href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}

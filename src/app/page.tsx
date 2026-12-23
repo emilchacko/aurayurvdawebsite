@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ClinicJsonLd } from "@/components/seo/clinic-json-ld";
+import { GoogleReviewTestimonials } from "@/components/content/google-review-testimonials";
 import { LocationMapCards } from "@/components/content/location-map-cards";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -379,18 +380,12 @@ export default function Home() {
       <section className="bg-[#edf0e8] py-12 sm:py-16">
         <Container>
           <SectionHeading
-            eyebrow="Google reviews"
-            title="Read Google reviews."
-            description={`Read current feedback about ${siteConfig.businessName} directly on Google.`}
+            eyebrow="Patient Google reviews"
+            title="Recent experiences at Aura Ayurveda."
+            description="Read a selection of concern-specific feedback from verified Google reviewer profiles."
           />
 
-          <div className="mt-7 flex flex-col gap-4 border-y border-[#d1d9ce] py-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-xl text-sm leading-7 text-[#58665c]">Read current feedback directly on Google. Reviews and ratings are hosted by Google and may change over time.</p>
-            <div className="flex flex-wrap gap-3">
-              <a href={siteConfig.googleBusinessProfileReviewUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-[#214d3a] px-5 text-sm font-semibold text-white">Review us on Google</a>
-              <Link href="/review-qr/" className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full border border-[#214d3a] px-5 text-sm font-semibold text-[#214d3a]">Print our review QR code</Link>
-            </div>
-          </div>
+          <GoogleReviewTestimonials />
         </Container>
       </section>
 

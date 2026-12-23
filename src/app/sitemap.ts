@@ -13,6 +13,7 @@ const indexablePaths = [
   "/about/",
   "/ayurveda/",
   "/ayurarogyam/",
+  "/ayurarogyam/reviews/",
   "/blog/",
   "/contact/",
   "/doctor/",

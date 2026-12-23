@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AyurarogyamGoogleReviews } from "@/components/content/ayurarogyam-google-reviews";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
@@ -183,6 +184,19 @@ export default function AyurarogyamPage() {
         </section>
 
         <section className="py-10 sm:py-14">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a05435]">
+            Ayurarogyam Google reviews
+          </p>
+          <h2 className="mt-3 max-w-2xl font-serif text-3xl text-[#1d3026] sm:text-4xl">
+            Patient experiences by concern.
+          </h2>
+          <p className="mt-3 max-w-3xl text-sm leading-7 text-[#58665c]">
+            Read a selection of concern-specific Google review themes about postnatal care, back pain, muscle pain, massage and consultations.
+          </p>
+          <AyurarogyamGoogleReviews preview />
+        </section>
+
+        <section className="pb-10 sm:pb-14">
           <div className="grid gap-6 rounded-xl bg-[#214d3a] p-6 text-white sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/75">
