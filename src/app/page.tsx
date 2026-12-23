@@ -46,6 +46,15 @@ const focusAreas = [
     treatmentName: "womens_wellness",
   },
   {
+    title: "Digestive Wellness",
+    summary: "Personalized guidance for IBS, bloating and digestive health.",
+    image: "/images/blog/ibs-bloating-digestive-health-ayurveda.webp",
+    href: "/blog/ibs-bloating-digestive-health-ayurveda/",
+    linkLabel: "Explore digestive wellness",
+    message: "Hello, I would like to enquire about Ayurvedic consultations for digestive health.",
+    treatmentName: "digestive_wellness",
+  },
+  {
     title: "Pregnancy & Postnatal Care",
     summary: "Supportive care during pregnancy and recovery after birth.",
     image: "/images/focus-areas/pregnancy-postnatal.jpg",
