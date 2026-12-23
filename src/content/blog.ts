@@ -69,6 +69,363 @@ export type BlogPost = {
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "ayurveda-work-stress-burnout-brain-fog-it-professionals",
+    title:
+      "Work Stress, Burnout and Brain Fog: How Ayurveda Approaches Mental Fatigue in IT Professionals",
+    metaTitle:
+      "Work Stress, Burnout & Brain Fog | Ayurveda for IT Professionals",
+    description:
+      "Experiencing work stress, burnout, brain fog or poor sleep? Explore Ayurvedic approaches to mental fatigue and stress management at Aura Ayurveda, Thiruvalla, Kerala.",
+    publishedDate: "2026-12-23",
+    updatedDate: "2026-12-23",
+    author: {
+      type: "Organization",
+      name: siteConfig.businessName,
+      url: siteConfig.siteUrl,
+    },
+    heroImage: {
+      src: "/images/blog/work-stress-burnout-brain-fog-it-professionals.webp",
+      alt: "Software professional showing mental fatigue while working at a laptop in a warm office setting",
+      width: 1400,
+      height: 933,
+    },
+    body: {
+      hook:
+        "It is 10:30 pm, and the workday ended hours ago. The laptop is closed, but the mind is still reviewing a release, a difficult message and tomorrow's meetings. Many technology professionals experience this state: physically tired, yet unable to switch off or think with their usual clarity.",
+      internationalTerms:
+        "This article is for software professionals, engineering managers, startup founders and other technology workers in Kerala and across India, including people visiting from Trivandrum, Kochi, Bangalore and Hyderabad, as well as Indian professionals and families living in the Gulf, USA and Europe.",
+      introduction:
+        "Modern technology work places sustained demands on attention. Long screen hours, continuous notifications, frequent meetings, tight deadlines and constant context switching can create cognitive overload. AI-driven changes may add uncertainty and pressure to keep learning, adapting and delivering. When effort continues without enough recovery, mental fatigue can begin to affect concentration, sleep, motivation and relationships. Ayurveda for work stress considers this pattern through the person's routine, digestion, sleep, stress level and overall constitution, rather than treating every tired professional in the same way.",
+      sections: [
+        {
+          heading: "Are you experiencing work burnout?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Symptoms of work burnout are often more persistent than ordinary end-of-day tiredness. They may include ongoing exhaustion, less enthusiasm for work, emotional detachment, irritability or a negative view of tasks that once felt meaningful. A person may become less effective at work, need more time to complete familiar tasks or continue feeling depleted after a weekend or holiday.",
+            },
+            {
+              type: "paragraph",
+              text: "Burnout among software engineers can develop gradually. A demanding sprint may be followed by another, and a difficult release may be followed by permanent availability. Recovery gets postponed because the feeling of falling behind feels worse than another late evening.",
+            },
+            {
+              type: "paragraph",
+              text: "The World Health Organization describes burnout as an occupational phenomenon resulting from chronic workplace stress that has not been successfully managed. Burnout is not laziness, poor character or a lack of motivation. It is not the same as clinical depression, although depression can be present alongside burnout and needs professional assessment.",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Persistent exhaustion that does not clearly improve with a few nights of rest",
+                "Reduced interest or enthusiasm for work",
+                "Feeling emotionally detached, cynical or unusually irritable",
+                "Difficulty completing tasks that previously felt manageable",
+                "Repeated work-related anxiety or difficulty recovering after time off",
+              ],
+            },
+          ],
+        },
+        {
+          heading: "Brain fog: when the mind no longer feels sharp",
+          boxed: true,
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Brain fog is a descriptive term for mental slowing and cognitive difficulty, not a medical diagnosis by itself. It may feel like reading the same code or document repeatedly, forgetting small details, taking longer to decide, losing a train of thought during meetings or struggling to organise a task that usually feels straightforward.",
+            },
+            {
+              type: "paragraph",
+              text: "People often use mental fog, brain fog and poor concentration interchangeably. Mental clarity may fluctuate through the day, especially after several hours of screens or a night of poor sleep. The experience can be upsetting because the person has not lost ambition or ability, but available attention feels smaller than the demands placed on it.",
+            },
+            {
+              type: "paragraph",
+              text: "Stress, prolonged mental effort, poor sleep, irregular meals, screens and certain health conditions may contribute to brain fog and mental fatigue. Anxiety, medication effects, anaemia, thyroid or metabolic problems, infections and other illnesses can also affect thinking. Persistent or worsening symptoms need medical assessment; Ayurveda should not replace evaluation or prescribed treatment.",
+            },
+          ],
+        },
+        {
+          heading: "Mental exhaustion and the inability to switch off",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ordinary tiredness may improve after rest. Mental exhaustion from work can remain even after physical fatigue has eased. Continuous problem-solving, repeated decision-making and frequent interruptions consume attention. People may spend more hours working but become less productive because every task requires greater effort.",
+            },
+            {
+              type: "subheading",
+              text: "Common signs include",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Overthinking pending tasks after work",
+                "Restlessness or a sense of urgency even during personal time",
+                "Screen fatigue and headaches or neck and shoulder tension",
+                "Difficulty concentrating after several hours of meetings",
+                "Decision fatigue and avoidance of even small tasks",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "A practical recovery plan should protect attention, not simply demand more discipline. Fewer unnecessary notifications, clearer priorities and real pauses can create the conditions for concentration to return.",
+            },
+          ],
+        },
+        {
+          heading: "Sleep problems due to work stress",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Work-related anxiety and stress can make it difficult to fall asleep. The mind may continue generating solutions, rehearsing conversations or reviewing unfinished tasks. Irregular sleep schedules and late-night screen use can make the sleep cycle less predictable. A person may sleep for several hours but wake feeling unrefreshed.",
+            },
+            {
+              type: "paragraph",
+              text: "Sleep quality influences concentration, mood and working memory. Ongoing sleep problems can therefore amplify brain fog and mental exhaustion. This relationship can become cyclical: poor sleep worsens work performance, work pressure grows and sleep becomes more difficult.",
+            },
+            {
+              type: "paragraph",
+              text: "It is reasonable to discuss persistent insomnia or severe daytime sleepiness with a qualified healthcare professional. Ayurveda's emphasis on Nidra, or sleep, can support a structured daily routine, but it does not replace assessment for sleep disorders or urgent care for concerning symptoms.",
+            },
+          ],
+        },
+        {
+          heading: "Understanding work stress through Ayurveda",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurveda considers a person's constitution, digestion, daily routine, sleep, stress, environment and capacity for change. Traditional concepts provide a framework for understanding patterns, but they should not be presented as modern diagnostic tests.",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Vata describes movement and activity. When overactive, an individual may describe restlessness, variable energy or difficulty settling, which can be relevant in some people experiencing stress.",
+                "Pitta describes intensity and transformation. Strong drive and overexertion can sometimes reflect a pattern that Ayurveda would consider carefully, especially where irritation or pressure is persistent.",
+                "Kapha describes stability and cohesion. Heaviness, low drive or reduced activity may be meaningful in a person's overall pattern, but may also arise from many other causes.",
+                "Manas refers to the mind; Nidra means sleep; Dinacharya means daily routine; Ojas is a traditional concept associated with vitality and wellbeing.",
+                "Sattva describes mental clarity, balance and wholesome awareness in traditional Ayurveda.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "These concepts do not prove that burnout or brain fog is caused by a particular Dosha. A clinician still needs to consider modern health factors and individual circumstances. An Ayurvedic consultation can discuss traditional and practical wellbeing approaches alongside appropriate medical care.",
+            },
+          ],
+        },
+        {
+          heading: "Ayurvedic therapies that may be considered",
+          blocks: [
+            {
+              type: "subheading",
+              text: "Shirodhara for stress management",
+            },
+            {
+              type: "paragraph",
+              text: "Shirodhara is a traditional procedure in which warm, prepared liquid is poured in a steady stream over the forehead as part of a supervised Ayurvedic treatment plan. It is often considered within relaxation and wellbeing care. It should not be presented as a cure for burnout, depression or brain fog. Suitability and comfort, including temperature, skin sensitivity and health history, need to be assessed.",
+            },
+            {
+              type: "subheading",
+              text: "Abhyanga for relaxation",
+            },
+            {
+              type: "paragraph",
+              text: "Abhyanga is traditional Ayurvedic oil massage. It may form part of a relaxation and self-care routine, and some people find it useful for easing physical tension. The choice of oil, technique and duration depends on individual assessment, and it is not appropriate for every person or every condition.",
+            },
+            {
+              type: "subheading",
+              text: "Takradhara",
+            },
+            {
+              type: "paragraph",
+              text: "Takradhara involves medicated buttermilk being poured in a controlled traditional procedure. It is considered only in selected cases and requires a professional assessment of suitability. It is not a universal stress treatment.",
+            },
+            {
+              type: "subheading",
+              text: "Panchakarma for mental wellbeing",
+            },
+            {
+              type: "paragraph",
+              text: "Panchakarma is an individualised Ayurvedic treatment approach, not simply a massage or spa package. Preparation, procedures, diet and duration depend on professional assessment. Every person experiencing stress does not need Panchakarma, and not every person is suitable for intensive procedures. At Aura Ayurveda, Panchakarma for stress management is considered only after a clinical conversation and appropriate review.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "For an overview of the care framework, see ",
+              linkText: "Ayurvedic Panchakarma care",
+              href: "/treatments/panchakarma-massage/",
+              after: " or explore ",
+            },
+            {
+              type: "linkedParagraph",
+              before: "",
+              linkText: "Ayurvedic body therapies",
+              href: "/treatments/ayurvedic-body-therapies/",
+              after: ".",
+            },
+          ],
+        },
+        {
+          heading: "Everyday habits to support mental clarity",
+          blocks: [
+            {
+              type: "orderedList",
+              items: [
+                "Keep a regular sleep and wake time when possible, even during demanding work periods.",
+                "Take short screen breaks, look into the distance and move your neck and shoulders gently.",
+                "Walk outdoors regularly and include appropriate physical activity within your ability.",
+                "Create a clear boundary around work: finish with a brief written plan, close work applications and avoid work messages late at night.",
+                "Practise gentle breathing or mindfulness without forcing the mind to become completely empty.",
+                "Eat regular meals, maintain hydration and avoid using caffeine as the main way to manage ongoing exhaustion.",
+                "Protect time with family, friends and other interests outside work.",
+                "Review workload and request support before concentration or health starts deteriorating.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "These habits are supportive measures, not a substitute for medical care or an expectation that the person alone is responsible for an unsafe or unsustainable workplace. If fatigue persists, professional assessment may be more important than another productivity technique.",
+            },
+          ],
+        },
+        {
+          heading: "When should you seek professional help?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Persistent or worsening brain fog, exhaustion or sleep problems deserve proper assessment. Seek appropriate medical help for significant difficulty functioning, severe anxiety, low mood, thoughts of self-harm, sudden confusion, fainting, neurological symptoms or ongoing sleep disturbance. Other health factors should be considered instead of assuming that every symptom is caused by work.",
+            },
+            {
+              type: "paragraph",
+              text: "You should not stop prescribed medication or replace urgent medical or mental health care with Ayurveda. An Ayurvedic consultation can be an additional conversation about routine and wellbeing, but it should respect diagnosis and treatment recommended by appropriately qualified professionals.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "Reliable organisations such as the ",
+              linkText: "World Health Organization",
+              href: "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+              after: " and recognised medical institutions provide information on burnout and occupational stress. These sources distinguish workplace burnout from broader medical conditions.",
+            },
+          ],
+        },
+        {
+          heading: "Planning an Ayurvedic consultation in Kerala",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Aura Ayurveda is located at Manjadi, Thiruvalla, Kerala, at Aura Ayurvedic Skin & Wellness Clinic. People in Trivandrum or Kochi who are considering a Kerala visit can contact the clinic before travelling. There is no Aura branch in Trivandrum or Kochi. Likewise, people from Bangalore and Hyderabad can enquire about visiting the clinic in Thiruvalla; this is not a local Bangalore or Hyderabad clinic.",
+            },
+            {
+              type: "paragraph",
+              text: "Travel planning should begin with a consultation enquiry, not a promise of a fixed treatment package. The clinician needs to understand the concern, health history and current medicines before making recommendations. Treatment duration and procedures cannot be confirmed responsibly without individual assessment.",
+            },
+            {
+              type: "paragraph",
+              text: "For NRIs from the Gulf, USA and Europe, it is practical to share an overview of symptoms and travel dates before arrival. Bring relevant medical reports and a list of medicines, avoid assumptions about treatment suitability and allow time for follow-up if recommended.",
+            },
+            {
+              type: "visitingInfo",
+            },
+          ],
+        },
+        {
+          heading: "Meet Aura Ayurveda",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Dr. Lidiya Thomas, BAMS, provides individual Ayurvedic consultations at Aura Ayurvedic Skin & Wellness Clinic in Manjadi, Thiruvalla, Kerala. The focus is careful assessment, practical guidance and traditional Ayurvedic care in the context of overall health.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "Learn more ",
+              linkText: "about Aura Ayurveda",
+              href: "/about/",
+              after: " and read the ",
+            },
+            {
+              type: "linkedParagraph",
+              before: "",
+              linkText: "consultation and contact information",
+              href: "/contact/",
+              after: ".",
+            },
+          ],
+        },
+        {
+          heading: "Speak with Aura Ayurveda",
+          afterArticle: true,
+          blocks: [
+            {
+              type: "contactCta",
+              text: "Feeling mentally exhausted or struggling to switch off from work? Speak with Aura Ayurveda about arranging an individual Ayurvedic consultation.",
+              whatsappMessage:
+                "Hello, I am interested in an Ayurvedic consultation for work stress, mental fatigue or sleep concerns. Please share the details.",
+              whatsappLabel: "Message on WhatsApp",
+            },
+          ],
+        },
+      ],
+    },
+    faq: [
+      {
+        question: "Can Ayurveda help with work-related stress?",
+        answer:
+          "Ayurveda may offer an individualised approach to routine, sleep, relaxation and wellbeing. It can support a broader stress-management plan, but it cannot replace medical or mental health care when those are needed. Results vary, and treatment suitability requires assessment.",
+      },
+      {
+        question: "What is the difference between burnout and mental fatigue?",
+        answer:
+          "Mental fatigue can be temporary and may improve after rest or a change in workload. Burnout is a more persistent occupational state associated with chronic workplace stress that has not been successfully managed. It may include emotional detachment, exhaustion and reduced effectiveness.",
+      },
+      {
+        question: "Can brain fog be caused by work stress?",
+        answer:
+          "Work stress, poor sleep and sustained mental effort can contribute to brain fog or difficulty concentrating. Other medical, medication-related and mental health causes may also be relevant. Persistent symptoms should be assessed rather than assumed to be stress alone.",
+      },
+      {
+        question: "Why do software engineers experience burnout?",
+        answer:
+          "Common contributors include long screen time, deadline pressure, frequent context switching, on-call demands, continuous notifications and limited recovery. Organisational expectations and workload play a major role, so individual wellbeing practices may not resolve an unsustainable work environment.",
+      },
+      {
+        question: "Can poor sleep cause brain fog?",
+        answer:
+          "Yes. Insufficient or non-restorative sleep can affect concentration, attention and decision-making. Ongoing sleep problems need a proper review, especially when accompanied by significant daytime sleepiness or other symptoms.",
+      },
+      {
+        question: "What is Shirodhara traditionally used for?",
+        answer:
+          "Shirodhara is traditionally used within Ayurvedic relaxation and wellbeing practices. It involves a controlled stream of warm prepared liquid over the forehead. It is not a proven cure for burnout, depression or brain fog and is only considered after individual assessment.",
+      },
+      {
+        question: "Is Panchakarma suitable for everyone experiencing stress?",
+        answer:
+          "No. Panchakarma is an individualised approach with preparation and procedures that depend on health status and assessment. Some people may not be suitable for intensive procedures, and stress alone does not indicate that Panchakarma is necessary.",
+      },
+      {
+        question: "How can I improve mental clarity naturally?",
+        answer:
+          "Helpful steps may include regular sleep, breaks from screens, outdoor movement, clear work boundaries, hydration, regular meals and manageable social connection. These measures may support wellbeing, but persistent or worsening symptoms need professional assessment.",
+      },
+      {
+        question: "Where can I find Ayurvedic treatment for stress near Trivandrum or Kochi?",
+        answer:
+          "Aura Ayurveda is in Manjadi, Thiruvalla, Kerala, not Trivandrum or Kochi. People visiting Kerala from those cities can enquire before travelling about an individual consultation and whether a visit is appropriate.",
+      },
+      {
+        question: "Can people from Bangalore and Hyderabad visit Aura Ayurveda in Kerala?",
+        answer:
+          "Yes. People from Bangalore and Hyderabad may enquire about arranging a consultation at Aura Ayurvedic Skin & Wellness Clinic in Manjadi, Thiruvalla. The clinic does not have a branch in either city.",
+      },
+      {
+        question: "Can NRIs consult Aura Ayurveda during a visit to Kerala?",
+        answer:
+          "NRIs may enquire before travelling to Kerala for an individual consultation. It helps to share relevant health information, travel dates and current medicines. Recommendations, duration and follow-up depend on assessment.",
+      },
+    ],
+    relatedLinks: [
+      { href: "/about/", label: "About Aura Ayurveda" },
+      { href: "/contact/", label: "Consultation and contact" },
+      { href: "/treatments/panchakarma-massage/", label: "Panchakarma care" },
+      { href: "/treatments/ayurvedic-body-therapies/", label: "Ayurvedic body therapies" },
+    ],
+    relatedTreatments: ["panchakarma-massage", "ayurvedic-body-therapies"],
+  },
+  {
     slug: "pcos-indian-women-living-abroad",
     title:
       "PCOS/PCOD in Indian Women Living Abroad: Symptoms, Lifestyle and an Ayurvedic Perspective",
