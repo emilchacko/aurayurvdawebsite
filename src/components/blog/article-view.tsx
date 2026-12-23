@@ -356,7 +356,6 @@ export function ArticleView({
           <div
             className={`mx-auto max-w-[70ch] space-y-6 ${ml ? "[&_h2]:leading-[1.4] [&_h3]:leading-[1.4]" : ""}`}
           >
-            <ArticleShare url={canonical} title={post.title} locale={locale} />
             {post.body.hook ? (
               <p className="text-lg leading-8 text-[#34463b]">
                 {post.body.hook}
@@ -431,6 +430,8 @@ export function ArticleView({
                   </div>
                 </section>
               ))}
+
+            <ArticleShare url={canonical} title={post.title} locale={locale} />
 
             <section aria-labelledby="related-reading">
               <h2
