@@ -69,6 +69,383 @@ export type BlogPost = {
 
 export const blogPosts: readonly BlogPost[] = [
   {
+    slug: "ibs-bloating-digestive-health-ayurveda",
+    title:
+      "IBS, Bloating and Digestive Problems: How Ayurveda Approaches Gut Health Naturally",
+    metaTitle:
+      "IBS, Bloating and Digestive Health | Ayurveda Approach",
+    description:
+      "Experiencing IBS, bloating or recurring digestive problems? Discover how Ayurveda approaches digestive health through personalized nutrition, lifestyle and traditional wellness practices.",
+    publishedDate: "2026-12-23",
+    updatedDate: "2026-12-23",
+    author: {
+      type: "Organization",
+      name: siteConfig.businessName,
+      url: siteConfig.siteUrl,
+    },
+    heroImage: {
+      src: "/images/blog/ibs-bloating-digestive-health-ayurveda.webp",
+      alt: "Calm, natural setting representing digestive wellbeing and a balanced lifestyle",
+      width: 1376,
+      height: 768,
+    },
+    body: {
+      hook:
+        "A meal should give you energy, not leave you wondering whether you can comfortably get through the rest of the day. Yet recurring bloating, abdominal discomfort or unpredictable bowel movements can affect work, travel, sleep and social plans.",
+      internationalTerms:
+        "This article is written for people in the United Kingdom, Germany, Ireland, the Netherlands, Switzerland and other European countries, as well as Indian NRIs and people considering Ayurvedic digestive wellness during a visit to Kerala.",
+      introduction:
+        "Irritable bowel syndrome and chronic bloating can be frustrating because symptoms are often variable. One meal feels acceptable, another is followed by stomach swelling or cramping, and constipation may alternate with diarrhoea. Some people begin avoiding foods or social occasions in the hope of preventing symptoms. Ayurveda approaches digestive health by considering the person as a whole: digestion, food habits, daily routine, stress, sleep and individual digestive tendencies. It is a traditional system of personalised care, not a single diet or a collection of quick remedies.",
+      sections: [
+        {
+          heading: "Understanding IBS and common digestive problems",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Irritable bowel syndrome is a common disorder of gut-brain interaction. It is associated with abdominal pain or discomfort, changes in bowel habits and, in many people, bloating. IBS symptoms recur over time and can fluctuate in severity. They are not explained only by an obvious structural abnormality; gut sensitivity and motility may both be involved.",
+            },
+            {
+              type: "subheading",
+              text: "Common IBS patterns",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "IBS-C: constipation is predominant, with infrequent stools, straining or a feeling of incomplete evacuation.",
+                "IBS-D: diarrhoea is predominant, with urgency or loose stools.",
+                "IBS-M: mixed bowel habits alternate between constipation and diarrhoea.",
+                "Functional bloating: visible or uncomfortable abdominal fullness that occurs with or between bowel changes.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "Chronic constipation can also occur without IBS, while IBS symptoms may overlap with coeliac disease, inflammatory bowel disease, infection, medication effects and other gastrointestinal conditions. A persistent change in bowel habits or abdominal symptoms therefore deserves appropriate medical assessment, particularly when there are warning signs.",
+            },
+          ],
+        },
+        {
+          heading: "Why do you feel bloated after eating?",
+          boxed: true,
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Bloating after eating can result from gas, fluid, slow gut movement or increased sensitivity to normal intestinal activity. Eating quickly, swallowing excess air, carbonated drinks, large meals and irregular eating patterns may contribute. For some people, fermentable carbohydrates known as FODMAPs can increase gas and bloating, although the same foods are tolerated without difficulty by others.",
+            },
+            {
+              type: "paragraph",
+              text: "Food intolerances, constipation and delayed stomach emptying can also make the abdomen feel swollen. Bloating is not always evidence of a food allergy. Lactose intolerance, dietary fibre changes and some sugar alcohols can be relevant, while symptoms may worsen at particular times of stress or poor sleep.",
+            },
+            {
+              type: "paragraph",
+              text: "A useful approach is not to remove every plausible food at once. A temporary, supervised elimination plan may help identify triggers, but long-term unnecessary restriction can reduce dietary quality and make mealtimes more stressful. A food and symptom diary may show patterns across meals, bowel habits, stress and sleep.",
+            },
+          ],
+        },
+        {
+          heading: "The gut-brain connection: how stress affects digestion",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "The gut and brain communicate through nerves, hormones and the immune system. This gut-brain connection helps explain why emotional stress or anxiety can alter intestinal movement and sensitivity. Stress may speed or slow bowel activity, increase awareness of normal sensations and worsen cramps or abdominal discomfort.",
+            },
+            {
+              type: "paragraph",
+              text: "Visceral hypersensitivity means the digestive tract is experienced more intensely than in people with less sensitive gut function. It can occur in IBS and is not imagined or voluntary. Poor sleep and chronic stress may reinforce the sensitivity cycle, making symptoms harder to predict.",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Keep meal times as regular as your schedule allows.",
+                "Eat slowly, sit comfortably and chew food thoroughly.",
+                "Walk gently after meals if that is comfortable and appropriate.",
+                "Use simple breathing or relaxation practices during recurring stress.",
+                "Maintain a consistent sleep routine and reduce late-night stimulation.",
+                "Treat digestive symptoms as information to discuss, rather than as a sign of personal failure.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "Mindful eating does not require perfect concentration. It simply means stopping other tasks for a few minutes, noticing hunger and fullness, and allowing enough time to finish a meal without rushing.",
+            },
+          ],
+        },
+        {
+          heading: "Understanding digestive health through Ayurveda",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurveda considers digestion a central expression of health. It asks how food is processed, how comfortable the person feels after meals, how regularly the bowels move and how energy, sleep, stress and emotional wellbeing interact. Assessment is individual, because the same symptom can arise from different patterns and may require different support.",
+            },
+            {
+              type: "subheading",
+              text: "Agni: digestive capacity",
+            },
+            {
+              type: "paragraph",
+              text: "Agni is the traditional Ayurvedic concept of digestive and transformative capacity. It is considered in relation to appetite, meal tolerance, bowel movement, energy and the body's response to food. A strong or irregular appetite does not by itself define Agni; a physician considers the full pattern before making a dietary recommendation.",
+            },
+            {
+              type: "subheading",
+              text: "Ama: improperly processed material",
+            },
+            {
+              type: "paragraph",
+              text: "Ama is a traditional concept used to describe incompletely processed or accumulated material when digestive and metabolic processes are not functioning comfortably. It is not a modern laboratory diagnosis. It should not be used to dismiss serious symptoms or delay investigation of warning signs.",
+            },
+            {
+              type: "subheading",
+              text: "Vata, Pitta and Kapha in digestive patterns",
+            },
+            {
+              type: "paragraph",
+              text: "Vata is associated with movement and may be considered when variable stools, gas or spasmodic discomfort are prominent. Pitta is associated with intensity and transformation and may be relevant where burning, urgency or heat-related symptoms are described. Kapha is associated with stability and cohesion and may inform an assessment of heaviness or sluggish digestive function. These patterns are considered together and may coexist or change.",
+            },
+            {
+              type: "paragraph",
+              text: "The Doshas should not be used as a substitute for diagnosing IBS or determining whether coeliac disease, inflammatory bowel disease or another condition is present. They add an individual traditional framework to a physician's assessment of food, routine and constitution.",
+            },
+            {
+              type: "subheading",
+              text: "Ahara: personalised nutrition",
+            },
+            {
+              type: "paragraph",
+              text: "Ahara means food and nourishment. Ayurvedic dietary guidance considers the quality and preparation of food, meal timing, hunger, digestive comfort, season and individual suitability. It may involve simple adjustments such as avoiding hurried eating, choosing warm or cooked foods when more tolerable, or reviewing combinations that consistently produce symptoms. Recommendations vary between people and should be reviewed against modern nutritional needs.",
+            },
+            {
+              type: "subheading",
+              text: "Dinacharya: the role of daily routine",
+            },
+            {
+              type: "paragraph",
+              text: "Dinacharya describes a daily structure that supports regular sleep, meals and activity. Bowel routines, eating schedules and rest may influence digestive comfort. An Ayurvedic physician can help a person build an achievable routine rather than recommending an unrealistic schedule.",
+            },
+          ],
+        },
+        {
+          heading: "How Ayurveda approaches IBS and digestive wellness",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Ayurvedic care for IBS begins with a detailed conversation: the symptom pattern, stool changes, pain, timing of bloating, meal triggers, sleep, stress, menstrual or other medical history, medicines and previous investigations. The practitioner considers whether the individual is primarily prone to constipation, diarrhoea or mixed symptoms and whether a different dietary or medical issue needs attention.",
+            },
+            {
+              type: "orderedList",
+              items: [
+                "Personalized dietary recommendations based on symptoms and suitable nutrition.",
+                "Changes to meal timing, portion size and the pace of eating.",
+                "Lifestyle adjustments that support sleep, movement and daily regularity.",
+                "Breathing, relaxation or mindfulness practices that address the stress-gut cycle.",
+                "Appropriate traditional therapies considered only after individual assessment.",
+                "Ongoing evaluation of symptoms, adherence and progress rather than a fixed protocol.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "This physician-led approach is more useful than copying an online herbal remedy or assuming that every person with IBS needs the same detox, supplement or restrictive diet. Traditional medicines and therapies require a professional assessment, particularly during pregnancy, when unwell, or when prescribed medicines are already in use.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "For an overview of the clinic's wider wellness approach, see ",
+              linkText: "Ayurveda at Aura",
+              href: "/ayurveda/",
+              after: " or explore ",
+            },
+            {
+              type: "linkedParagraph",
+              before: "",
+              linkText: "Ayurvedic body therapies",
+              href: "/treatments/ayurvedic-body-therapies/",
+              after: " when considering whether a supervised therapy may be relevant.",
+            },
+          ],
+        },
+        {
+          heading: "What does clinical research say about Ayurveda and IBS?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "A 2021 exploratory German clinical trial compared individualized Ayurvedic nutritional therapy with conventional nutritional therapy, including a low-FODMAP approach, in people with IBS. The study randomized 69 participants: 35 to the Ayurvedic group and 34 to the conventional group.",
+            },
+            {
+              type: "paragraph",
+              text: "Both groups showed improvement in IBS symptom scores over the study period. The Ayurvedic nutritional therapy group showed an encouraging greater improvement in the prespecified symptom-severity analysis, but the study was exploratory and had important limits. Its findings support further investigation of individualized Ayurvedic nutrition rather than proving a universal treatment effect.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "The complete trial is published in ",
+              linkText: "Frontiers in Medicine",
+              href: "https://doi.org/10.3389/fmed.2021.622029",
+              after: ". PubMed also provides the abstract and study details (PMID 34552937).",
+            },
+            {
+              type: "paragraph",
+              text: "The practical lesson is that structured dietary support can help IBS, while individual response varies. A modern digestive-health plan should combine evidence-based dietary guidance, symptom monitoring and medical evaluation where appropriate, with Ayurvedic principles integrated thoughtfully rather than through fixed recipes or exaggerated promises.",
+            },
+          ],
+        },
+        {
+          heading: "Practical daily habits for better digestive health",
+          blocks: [
+            {
+              type: "orderedList",
+              items: [
+                "Eat meals at regular times when possible.",
+                "Chew food properly and take enough time to eat without screens or rushing.",
+                "Identify individual food triggers with a clinician or dietitian rather than removing broad food groups indefinitely.",
+                "Maintain adequate hydration, unless your doctor has given a different fluid recommendation.",
+                "Include appropriate physical activity, such as walking, within your usual health capacity.",
+                "Maintain a consistent sleep schedule.",
+                "Use practical stress-management techniques, including breathing, rest and social support.",
+                "Avoid unnecessary restrictive diets and unregulated supplement combinations.",
+                "Keep a short food, symptom and stool diary for several weeks.",
+                "Ask for individualized dietary guidance if symptoms are persistent or significantly affect life.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "These habits are supportive measures, not a replacement for diagnosis or treatment. If a symptom changes, worsens or is accompanied by warning signs, seek medical assessment.",
+            },
+          ],
+        },
+        {
+          heading: "When should you seek medical attention?",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Recurring abdominal symptoms should be discussed with a qualified healthcare professional when they are persistent or changing. Seek prompt medical advice for blood in the stools, unexplained weight loss, anaemia, persistent vomiting, a new and progressive change in bowel habits, or severe or worsening abdominal pain.",
+            },
+            {
+              type: "paragraph",
+              text: "Relevant family history of colorectal cancer or inflammatory bowel disease, symptoms beginning later in life, fever or marked weakness may also require earlier assessment. Conditions such as coeliac disease and inflammatory bowel disease need appropriate testing and specialist care. Ayurveda can complement a person's overall wellbeing plan, but it should not delay urgent or necessary investigation.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "The ",
+              linkText: "NHS information on IBS",
+              href: "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/",
+              after: " outlines common symptoms and treatment pathways for UK readers. NICE and NIDDK guidance also provide evidence-based information on IBS, coeliac disease and gastrointestinal health.",
+            },
+            {
+              type: "paragraph",
+              text: "Do not stop prescribed medication or change medical treatment because of an Ayurvedic recommendation. A joint plan should be discussed with the responsible clinicians.",
+            },
+          ],
+        },
+        {
+          heading: "How Aura Ayurveda approaches digestive wellness",
+          blocks: [
+            {
+              type: "paragraph",
+              text: "Dr. Lidiya Thomas, BAMS, provides individualized Ayurvedic consultations at Aura Ayurveda, Manjadi, Thiruvalla, Kerala. For digestive concerns, the assessment considers symptoms, dietary patterns, bowel habits, sleep, stress, health history and current treatment. Recommendations are shaped to the individual rather than based on a generic digestive package.",
+            },
+            {
+              type: "unorderedList",
+              items: [
+                "Assessment of digestive symptoms and lifestyle patterns.",
+                "Individualized Ayurvedic dietary guidance.",
+                "Discussion of meal timing, food suitability and daily routine.",
+                "Relaxation and stress-management considerations.",
+                "Traditional therapies only if clinically appropriate.",
+                "Progress review and follow-up advice.",
+              ],
+            },
+            {
+              type: "paragraph",
+              text: "People in the United Kingdom, Germany, Ireland, the Netherlands, Switzerland and elsewhere may enquire about online consultations where available and subject to applicable professional and regulatory requirements. A remote consultation can discuss symptoms and routine, but it cannot replace emergency care or investigations that require a local doctor.",
+            },
+            {
+              type: "linkedParagraph",
+              before: "Learn more ",
+              linkText: "about Dr. Lidiya and Aura Ayurveda",
+              href: "/doctor/",
+              after: ", or use the ",
+            },
+            {
+              type: "linkedParagraph",
+              before: "",
+              linkText: "consultation and contact page",
+              href: "/contact/",
+              after: " to plan an enquiry or visit.",
+            },
+          ],
+        },
+        {
+          heading: "Take the First Step Towards Better Digestive Health",
+          afterArticle: true,
+          blocks: [
+            {
+              type: "contactCta",
+              text: "Digestive health is closely connected with your food habits, daily routine and overall wellbeing. Ayurveda takes an individualized approach to understanding these patterns. Consult Dr. Lidiya Thomas at Aura Ayurveda to explore a personalized approach to digestive wellness.",
+              whatsappMessage:
+                "Hello, I read your article about IBS and digestive health. I would like to know more about a consultation with Dr. Lidiya Thomas.",
+              whatsappLabel: "Discuss Your Digestive Health on WhatsApp",
+            },
+          ],
+        },
+      ],
+    },
+    faq: [
+      {
+        question: "Can Ayurveda help with IBS?",
+        answer:
+          "Ayurveda offers an individualized approach to diet, routine and stress-related wellbeing. It may be considered alongside evidence-based IBS care. A healthcare professional should assess symptoms and rule out other conditions where needed.",
+      },
+      {
+        question: "Why do I feel bloated after eating?",
+        answer:
+          "Bloating after meals may relate to eating quickly, gas, constipation, FODMAP-rich foods, food intolerances or gut sensitivity. It can vary between individuals and should be evaluated when persistent or associated with warning signs.",
+      },
+      {
+        question: "Can stress cause bloating and constipation?",
+        answer:
+          "Stress can influence gut movement and sensitivity through the gut-brain connection. It may contribute to bloating or a change in bowel habits, although constipation can also have dietary, medication or medical causes.",
+      },
+      {
+        question: "What is the difference between IBS and other digestive problems?",
+        answer:
+          "IBS is a disorder of gut-brain interaction that involves recurring abdominal pain or discomfort and bowel habit changes. Coeliac disease and inflammatory bowel disease involve different mechanisms and require specific medical assessment.",
+      },
+      {
+        question: "How does Ayurveda understand digestive health?",
+        answer:
+          "Ayurveda considers digestion through concepts such as Agni, Ama, Ahara, Dinacharya and individual Dosha patterns. It uses these concepts to build individualized dietary and lifestyle guidance rather than a universal remedy.",
+      },
+      {
+        question: "What foods can trigger IBS symptoms?",
+        answer:
+          "Individual triggers vary. FODMAP-rich foods, lactose, high-fat meals, coffee or carbonated drinks can affect some people. Restriction should be targeted and reviewed, rather than becoming an unnecessary long-term diet.",
+      },
+      {
+        question: "Can poor sleep affect digestive health?",
+        answer:
+          "Yes. Poor sleep and stress can affect pain sensitivity, appetite and gut function. A consistent sleep schedule may support digestive wellbeing as part of a broader plan.",
+      },
+      {
+        question: "What is Agni in Ayurveda?",
+        answer:
+          "Agni is the traditional Ayurvedic concept of digestive and transformative capacity. An Ayurvedic physician considers appetite, meal tolerance, bowel habits and overall symptoms rather than relying on Agni alone.",
+      },
+      {
+        question: "How does an Ayurvedic physician assess digestive problems?",
+        answer:
+          "The physician asks about symptoms, bowel patterns, food and stress, sleep, health history, medicines and previous investigations. Recommendations are individualized and appropriate warning signs are referred for medical assessment.",
+      },
+      {
+        question: "Can I consult an Ayurvedic doctor online from the UK or Europe?",
+        answer:
+          "Online consultation may be available, subject to professional, regulatory and location requirements. Aura Ayurveda can discuss suitability and next steps before arranging a consultation.",
+      },
+    ],
+    relatedLinks: [
+      { href: "/doctor/", label: "Dr. Lidiya Thomas" },
+      { href: "/ayurveda/", label: "Ayurveda and consultations" },
+      { href: "/contact/", label: "Contact Aura Ayurveda" },
+      { href: "/blog/food-as-medicine-ayurveda/", label: "Food as medicine in Ayurveda" },
+    ],
+    relatedTreatments: ["ayurvedic-body-therapies"],
+  },
+  {
     slug: "ayurveda-work-stress-burnout-brain-fog-it-professionals",
     title:
       "Work Stress, Burnout and Brain Fog: How Ayurveda Approaches Mental Fatigue in IT Professionals",
