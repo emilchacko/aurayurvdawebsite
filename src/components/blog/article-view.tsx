@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ArticleShare } from "@/components/blog/article-share";
 import { ClinicJsonLd } from "@/components/seo/clinic-json-ld";
 import { VisitingKeralaInfo } from "@/components/content/visiting-kerala-info";
 import { RelatedTreatments } from "@/components/content/related-content";
@@ -355,6 +356,7 @@ export function ArticleView({
           <div
             className={`mx-auto max-w-[70ch] space-y-6 ${ml ? "[&_h2]:leading-[1.4] [&_h3]:leading-[1.4]" : ""}`}
           >
+            <ArticleShare url={canonical} title={post.title} locale={locale} />
             {post.body.hook ? (
               <p className="text-lg leading-8 text-[#34463b]">
                 {post.body.hook}

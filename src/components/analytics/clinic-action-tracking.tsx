@@ -78,7 +78,13 @@ export function ClinicActionTracking() {
         page_category: getPageCategory(pagePath),
       };
 
-      if (href.startsWith("https://wa.me/")) {
+      if (link.dataset.trackShare) {
+        window.gtag?.("event", "article_share", {
+          ...eventParameters,
+          share_network: link.dataset.trackShare,
+          article_title: document.title,
+        });
+      } else if (href.startsWith("https://wa.me/")) {
         window.gtag?.("event", "whatsapp_click", {
           ...eventParameters,
           treatment_name: getTreatmentName(link, pagePath),
